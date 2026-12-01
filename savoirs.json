@@ -1283,6 +1283,64 @@
           "url": "https://www.khm.uio.no/english/visit-us/viking-ship-museum/viking-age/weapons-and-golden-treasures/weapons/gjermundbu.html"
         }
       ]
+    },
+    {
+      "n": 23,
+      "date": "2026-12-07",
+      "domaine": "Physique",
+      "titre": "Pourquoi une goutte de café sèche en anneau, et pas une goutte de whisky",
+      "chapo": "La tache de café, plus foncée sur son pourtour, a résisté aux explications jusqu'en 1997. Sa physique sert aujourd'hui à mieux imprimer, peindre et analyser des gouttes de sang.",
+      "chiffre": {
+        "valeur": "90 %",
+        "legende": "Part des particules d'une goutte d'eau qui finissent sur le bord en séchant, selon l'expérience de Deegan et ses collègues (1997)"
+      },
+      "court": "Posez une tasse de café sur une table, laissez une goutte sécher : la tache obtenue est pâle au centre et sombre sur le bord. En 1997, des physiciens de l'université de Chicago ont expliqué ce phénomène dans la revue Nature. Le bord de la goutte reste accroché à la surface, alors que c'est là que l'eau s'évapore le plus vite. Pour compenser cette perte, le liquide afflue du centre vers le pourtour et entraîne avec lui les grains de café, qui s'y entassent. Dans leurs expériences avec de minuscules billes de plastique, environ 90 % des particules finissaient sur la ligne de bord. Ce mécanisme est universel : il ne dépend ni du liquide, ni de la surface, ni de ce qui est dissous. On sait pourtant le contrarier. En 2011, une équipe de Pennsylvanie a montré que des particules allongées, en forme de grain de riz, se collent entre elles à la surface et se déposent uniformément. Et en 2016, des chercheurs de Princeton ont découvert que le whisky laisse une trace régulière, grâce à l'alcool, à des tensioactifs naturels et à des molécules qui adhèrent au verre.",
+      "detaille": [
+        "La « tache de café » est l'une de ces énigmes du quotidien que tout le monde a vues sans jamais se demander pourquoi. Une goutte de café, de thé ou d'eau boueuse qui sèche ne laisse pas un disque uniforme : elle dessine un anneau net et sombre, avec un intérieur presque vide. Les physiciens parlent d'« effet tache de café » (coffee-ring effect), et ce détail domestique concerne en réalité tous les procédés où un liquide chargé de particules s'évapore : encres, peintures, vernis, dépôts biologiques.",
+        "L'explication date de 1997. Robert Deegan, Sidney Nagel, Thomas Witten et leurs collègues de l'Institut James Franck, à Chicago, l'ont publiée dans Nature. Leur point de départ est une observation simple : pendant le séchage, le bord de la goutte ne recule pas. Il reste « épinglé » sur la surface, accroché par les petites aspérités du support et par les premières particules déposées.",
+        "Or l'évaporation n'est pas la même partout. Près du bord, la couche de liquide est très mince et la vapeur s'échappe plus facilement vers l'air environnant, si bien que c'est là qu'elle est la plus rapide. Comme le bord ne bouge pas, l'eau perdue sur le pourtour doit être remplacée. Un courant se met donc en place à l'intérieur de la goutte, du centre vers la périphérie. Ce flux emporte les particules en suspension et les accumule sur la ligne de contact, où elles restent piégées quand le liquide disparaît.",
+        "Pour le vérifier, l'équipe a déposé sur du verre des gouttes d'eau d'environ 4 millimètres de rayon contenant des microsphères de polystyrène, en très faible concentration. Des billes de 1 micromètre étaient suivies en vidéo pour visualiser l'écoulement, et des billes de 10 micromètres comptées une à une sur le bord. Le taux d'évaporation mesuré concordait à 2 % près avec la théorie, et près de 90 % des particules atteignaient la ligne de contact. La masse accumulée sur le bord augmentait au cours du temps selon une loi prévue par le calcul.",
+        "Point frappant : les auteurs ont montré que la gravité, l'électricité statique ou la diffusion des particules ne jouent presque aucun rôle. Seuls comptent un bord fixe et une évaporation plus forte en périphérie. C'est pourquoi l'effet apparaît avec des liquides et des supports très différents, et pourquoi il est si difficile à éviter.",
+        "Les chercheurs ont ensuite cherché comment l'empêcher. En 2006, Hua Hu et Ronald Larson, de l'université du Michigan, ont souligné le rôle des écoulements dits de Marangoni, provoqués par des différences de tension de surface. Dans certains liquides organiques, ces courants font tourner le liquide en boucle et ramènent les particules vers le centre : l'anneau disparaît. Dans l'eau pure, ces courants sont trop faibles pour l'emporter.",
+        "En 2011, Peter Yunker et Arjun Yodh, à l'université de Pennsylvanie, ont joué sur la forme des grains. Des particules sphériques forment un anneau ; des particules légèrement étirées en ellipsoïdes déforment la surface du liquide, s'attirent fortement et se bloquent en un réseau qui couvre toute la goutte. Le dépôt devient alors uniforme. Enfin, en 2016, l'équipe de Howard Stone, à Princeton, a étudié le whisky, qui sèche en film régulier. Elle a montré que trois ingrédients suffisent : un mélange d'eau et d'alcool, qui crée des tourbillons de surface, une pincée de tensioactif, et un polymère qui adhère au verre et retient les particules là où elles se posent. Ces résultats intéressent directement l'impression à jet d'encre, la fabrication de puces à ADN ou de composants optiques, et les revêtements, où un dépôt irrégulier est un défaut coûteux."
+      ],
+      "analyse": [
+        "## Un phénomène banal longtemps ignoré",
+        "Les traces laissées par des gouttes qui sèchent ont été observées depuis toujours, sur les nappes comme sur les vitres. Pourtant, il a fallu attendre la fin du XXe siècle pour qu'un article de physique en donne une explication complète. Ce retard tient à la nature du problème : il mêle évaporation, écoulement dans une goutte très fine, forme de la surface libre et comportement des particules au contact du support. C'est un sujet typique de la « matière molle », un domaine qui étudie les liquides complexes, les mousses, les gels ou les grains, et qui s'intéresse volontiers aux phénomènes de cuisine ou de salle de bain parce qu'ils cachent souvent des mécanismes généraux.",
+        "## Le mécanisme découvert à Chicago",
+        "L'article de Deegan et de ses coauteurs, paru dans Nature en octobre 1997, repose sur deux conditions. La première est l'épinglage : la ligne de contact entre le liquide, le support et l'air reste immobile pendant presque tout le séchage. La seconde est une évaporation plus intense près du bord, parce que la vapeur y diffuse plus facilement vers l'air. Ensemble, ces deux conditions imposent un écoulement capillaire dirigé vers l'extérieur : il faut sans cesse réalimenter le bord en liquide. Les particules suivent ce courant comme des feuilles emportées par une rivière.",
+        "L'équipe ne s'est pas contentée d'un raisonnement. Elle a mesuré la vitesse d'évaporation de gouttes d'eau de 4 millimètres de rayon, filmé des billes de 1 micromètre pour suivre l'écoulement et compté des billes de 10 micromètres sur le bord. Les mesures concordaient avec la théorie de l'évaporation limitée par la diffusion de la vapeur, à 2 % près. La masse déposée sur l'anneau grandissait selon une loi de puissance du temps, avec un exposant mesuré de 1,3 environ, proche de la valeur calculée pour l'angle de contact utilisé. Les auteurs ont aussi vérifié que d'autres effets envisageables, comme la gravité, les charges électriques ou la diffusion des particules, restaient négligeables. Ils ont bien observé des circulations liées à la tension de surface, mais d'un poids secondaire dans l'eau.",
+        "## Le rôle caché de la tension de surface",
+        "Ces circulations sont justement au cœur du travail publié en 2006 par Hua Hu et Ronald Larson, de l'université du Michigan, dans le Journal of Physical Chemistry B. La tension de surface, cette « peau » qui tient la goutte rassemblée, varie avec la température. Or l'évaporation refroidit inégalement la goutte, ce qui crée des écarts de tension le long de sa surface. Le liquide est alors tiré vers les zones où la tension est la plus forte : c'est l'effet Marangoni, du nom d'un physicien italien du XIXe siècle. Hu et Larson ont montré que, pour des liquides organiques simples, cette circulation en boucle l'emporte et ramène les particules vers le centre. Leur conclusion est nette : pour obtenir un anneau, il faut non seulement un bord épinglé, mais aussi un effet Marangoni faible, condition que remplit généralement l'eau.",
+        "## Quand la forme des grains change tout",
+        "En 2011, Peter Yunker, Tim Still, Matthew Lohr et Arjun Yodh, à l'université de Pennsylvanie, ont publié dans Nature une autre parade, qui ne touche pas au liquide mais aux particules. Avec des billes de plastique sphériques, ils retrouvent l'anneau classique. Avec des particules de même matière étirées en ellipsoïdes, tout change : en arrivant à la surface, ces grains allongés la déforment, ce qui crée entre eux une forte attraction capillaire. Ils s'agrègent, forment un réseau lâche et restent coincés à la surface au lieu d'être emportés vers le bord. Le dépôt final couvre alors tout le disque. Selon Peter Yunker, cité dans le communiqué de son université, un étirement d'environ 20 % suffit. L'expérience inverse confirme le mécanisme : en ajoutant un tensioactif, qui affaiblit la tension de surface, les ellipsoïdes se libèrent et l'anneau revient. Les chercheurs ont aussi montré qu'un mélange bien choisi de sphères et d'ellipsoïdes permet de régler le dépôt.",
+        "## La leçon du whisky",
+        "Le whisky, lui, sèche spontanément en un film assez régulier. En 2016, Hyoungsoo Kim, François Boulogne, Howard Stone et leurs collègues de Princeton ont publié dans Physical Review Letters l'explication de cette exception. Ils ont filmé des gouttes d'un peu plus d'un millimètre de rayon et identifié une succession d'écoulements. Au début, l'éthanol, plus volatil que l'eau, s'évapore inégalement et provoque de vigoureux tourbillons de Marangoni. Ensuite, des tensioactifs naturels, probablement des phospholipides issus des matières premières, entretiennent des courants qui contrecarrent la fuite vers le bord. Enfin, des macromolécules qui adhèrent au verre retiennent les particules là où elles se posent. Les chercheurs ont reproduit l'effet avec un simple mélange d'eau et d'alcool, auquel ils ont ajouté 0,05 % d'un tensioactif et 0,05 % d'un polymère qui se fixe sur le verre. Sans ce polymère, le dépôt restait irrégulier ; un mélange d'eau et d'alcool seul ne suffisait pas non plus.",
+        "## Ce qu'il faut retenir",
+        "L'anneau d'une tache de café vient d'un bord de goutte qui reste fixe pendant que l'eau s'évapore plus vite sur le pourtour : un courant interne pousse alors les particules vers l'extérieur, où près de 90 % d'entre elles s'accumulent. Ce mécanisme, établi en 1997, est très général, ce qui explique son omniprésence. On peut toutefois le neutraliser, en favorisant des courants de Marangoni qui ramènent le liquide vers le centre, en utilisant des particules allongées qui se figent à la surface, ou en combinant comme le whisky alcool, tensioactifs et molécules collantes. Ces travaux intéressent l'impression à jet d'encre, les peintures, les revêtements et les tests de diagnostic, où l'on cherche des dépôts parfaitement homogènes. Ils rappellent aussi qu'une observation de cuisine peut ouvrir un vaste champ de recherche."
+      ],
+      "sources": [
+        {
+          "titre": "Capillary flow as the cause of ring stains from dried liquid drops",
+          "media": "Deegan et al., 1997, Nature",
+          "url": "https://doi.org/10.1038/39827"
+        },
+        {
+          "titre": "Suppression of the coffee-ring effect by shape-dependent capillary interactions",
+          "media": "Yunker et al., 2011, Nature",
+          "url": "https://doi.org/10.1038/nature10344"
+        },
+        {
+          "titre": "Controlled uniform coating from the interplay of Marangoni flows and surface-adsorbed macromolecules",
+          "media": "Kim et al., 2016, Physical Review Letters",
+          "url": "https://doi.org/10.1103/PhysRevLett.116.124501"
+        },
+        {
+          "titre": "Marangoni effect reverses coffee-ring depositions",
+          "media": "Hu et Larson, 2006, The Journal of Physical Chemistry B",
+          "url": "https://doi.org/10.1021/jp0609232"
+        }
+      ]
     }
   ]
 }
