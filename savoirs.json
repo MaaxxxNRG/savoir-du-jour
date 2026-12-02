@@ -1341,6 +1341,68 @@
           "url": "https://doi.org/10.1021/jp0609232"
         }
       ]
+    },
+    {
+      "n": 24,
+      "date": "2026-12-08",
+      "domaine": "Gastronomie",
+      "titre": "Le pain ne rassit pas parce qu'il sèche, mais parce que son amidon recristallise",
+      "chapo": "Une baguette enfermée dans un sac étanche durcit quand même en un jour ou deux. Les chimistes des céréales ont montré que le coupable est l'amidon de la mie, qui se range peu à peu en cristaux, et qu'un passage au four peut défaire ce travail.",
+      "chiffre": {
+        "valeur": "60 °C",
+        "legende": "Température au-delà de laquelle les cristaux d'amidon de la mie fondent et le pain rassis retrouve en partie sa souplesse (Lindet, 1902 ; Katz)"
+      },
+      "court": "On croit souvent qu'un pain rassit parce qu'il perd son eau. Dès le XIXe siècle, le chimiste français Jean-Baptiste Boussingault a pourtant montré qu'un pain gardé dans une atmosphère saturée d'humidité durcit quand même. Le vrai responsable est l'amidon, qui forme l'essentiel de la mie. Pendant la cuisson, ses grains gonflent d'eau et ses longues molécules se désordonnent, ce qui donne une mie souple. En refroidissant, elles se réorganisent lentement en petits cristaux qui emprisonnent l'eau : c'est la rétrogradation. Dans les années 1920, le chercheur néerlandais Jan Rudolph Katz l'a observée aux rayons X. Le phénomène dépend beaucoup de la température. Katz avait constaté qu'il était le plus rapide autour de 0 °C, et une étude argentine de 2011 a confirmé qu'à 4 °C, la température d'un réfrigérateur, l'amidon du pain recristallise plus vite qu'à 25 °C. Mettre son pain au frigo accélère donc son vieillissement, alors que la congélation le ralentit fortement. Bonne nouvelle : la rétrogradation est en partie réversible. Réchauffé au-delà d'environ 60 °C, le pain voit ses cristaux fondre et retrouve un peu de moelleux, jusqu'à ce qu'il refroidisse.",
+      "detaille": [
+        "Le pain rassis est l'un des rares phénomènes de cuisine qui ait occupé les chimistes pendant près de deux siècles. L'explication intuitive, le dessèchement, a été écartée tôt. Jean-Baptiste Boussingault, agronome et chimiste français, a conservé du pain dans une atmosphère saturée en humidité, où il ne pouvait pas sécher : la mie a durci comme celle d'un pain laissé à l'air libre. Un rapport publié en 1950 par Hintzer, de l'institut néerlandais de recherche nutritionnelle TNO, résume ce résultat fondateur : puisque le pain ne perd pas d'eau et rassit tout de même, la perte d'humidité ne peut pas être la cause principale.",
+        "La clé se trouve dans l'amidon, qui compose environ les trois quarts de la farine de blé. Il est fait de deux molécules : l'amylose, une longue chaîne presque droite, et l'amylopectine, très ramifiée comme un buisson. Dans le grain de blé, ces molécules sont rangées en granules partiellement cristallins. Au four, en présence de l'eau de la pâte, les granules gonflent et perdent leur ordre : on parle de gélatinisation. Cette structure désordonnée, prise dans le réseau de gluten et remplie de bulles de gaz, donne la mie souple d'un pain qui sort du four.",
+        "Dès que le pain refroidit, les molécules recommencent à s'associer. L'amylose, plus simple, se range en quelques heures et fixe la structure de la mie. L'amylopectine, elle, se réorganise lentement, sur plusieurs jours, en petits cristaux qui retiennent des molécules d'eau. C'est ce qu'on appelle la rétrogradation de l'amidon. Dès les années 1920, le chercheur néerlandais Jan Rudolph Katz a montré par diffraction des rayons X que l'amidon du pain qui vieillit retrouve un état partiellement cristallin, semblable à celui d'une colle d'amidon laissée au repos.",
+        "En 2003, Gray et BeMiller, de l'université Purdue aux États-Unis, ont publié une grande synthèse sur le sujet. Leur conclusion : la rétrogradation de l'amylopectine est l'hypothèse la plus solide, mais elle n'agit pas seule. Comme les cristaux d'amidon captent de l'eau, celle-ci quitte le réseau de gluten, qui devient plus rigide. Le rassissement serait donc un ensemble de mécanismes imbriqués. En parallèle, l'eau migre aussi de la mie vers la croûte, qui ramollit et perd son croustillant.",
+        "La température joue un rôle surprenant. Katz avait observé que le rassissement s'arrête presque au-dessus de 60 °C et en dessous de -30 °C, et qu'il est le plus rapide juste autour du point de congélation. En 2011, une équipe argentine a conservé du pain à 25 °C, à 4 °C et à -18 °C, et suivi la cristallisation de l'amidon aux rayons X. À 4 °C, la vitesse de rétrogradation était la plus élevée. À -18 °C, aucun nouveau cristal ne se formait : seuls ceux déjà présents grossissaient, et l'eau restait presque immobile pendant 23 jours.",
+        "Conséquence pratique : le réfrigérateur, qui protège bien contre les moisissures, est le pire endroit pour garder la texture d'un pain. Le congélateur, lui, ralentit fortement le processus sans l'arrêter tout à fait. Ces résultats rejoignent une vieille expérience rapportée par Hintzer : une boulangerie de Rotterdam avait conservé des pains plusieurs semaines vers -30 °C, à une fraîcheur proche de celle d'un pain de huit heures, mais le procédé coûtait trop cher.",
+        "Reste une bonne nouvelle : la rétrogradation est réversible. Dès 1902, le chimiste français Lindet a montré qu'en chauffant la mie au-delà de 60 °C, avec assez d'eau, on lui rend sa fraîcheur. Les cristaux d'amylopectine fondent, et l'eau qu'ils retenaient redevient disponible. L'effet ne dure pas : en refroidissant, l'amidon recristallise, souvent plus vite encore, et le pain réchauffé doit se manger tiède."
+      ],
+      "analyse": [
+        "## Une vieille énigme de boulanger",
+        "Comprendre le vieillissement du pain intéresse autant la chimie que l'économie de la boulangerie. Pendant longtemps, l'idée dominante était simple : le pain sèche. Elle paraît confirmée par l'expérience, puisqu'un pain oublié plusieurs semaines finit dur comme une pierre. Mais ce stade ultime, réel, se distingue du rassissement des premiers jours, qui transforme une mie élastique en mie friable et cassante alors que le pain contient encore presque toute son eau.",
+        "L'expérience de Jean-Baptiste Boussingault a été décisive. En conservant du pain dans une atmosphère saturée d'humidité, il a montré que la mie durcit même lorsque le pain ne peut pas sécher. Le rapport rédigé en 1950 par Hintzer, à l'institut néerlandais TNO, en fait le point de départ de toute la recherche ultérieure : il fallait chercher la cause à l'intérieur de la mie, dans la façon dont ses constituants évoluent au cours du temps.",
+        "## L'amidon, un matériau qui se range tout seul",
+        "La farine de blé est surtout composée d'amidon, accompagné de protéines, dont le gluten. L'amidon se présente en granules où deux molécules cohabitent. L'amylose forme de longues chaînes de glucose presque linéaires. L'amylopectine est beaucoup plus grosse et ramifiée. Dans le grain, ces molécules sont ordonnées. La cuisson défait cet ordre : en chauffant avec l'eau de la pâte, les granules gonflent, se déforment et laissent échapper une partie de l'amylose. C'est la gélatinisation, qui fige la mie autour des bulles de gaz produites par la levure.",
+        "Ce désordre est instable. Comme un tiroir qu'on aurait vidé en vrac, il tend à revenir vers un état plus rangé. L'amylose s'associe très vite, en quelques heures, et c'est elle qui donne sa tenue à la mie refroidie. L'amylopectine prend son temps : ses ramifications s'alignent peu à peu pendant des jours et forment des zones cristallines. Jan Rudolph Katz l'a mis en évidence dès les années 1920 grâce aux rayons X : le motif de diffraction d'un pain qui vieillit ressemble à celui d'un gel d'amidon qui recristallise. La synthèse de Fadda et ses collègues, publiée en 2014 par des chercheurs de l'université de Sassari et de l'institut espagnol IATA, rappelle que les calorimètres ont depuis permis de mesurer cette recristallisation, en dosant l'énergie nécessaire pour faire fondre les cristaux.",
+        "## Un phénomène à plusieurs mécanismes",
+        "Si la rétrogradation de l'amylopectine est le cœur du problème, elle n'explique pas tout. En 2003, Gray et BeMiller, de l'université Purdue, ont passé en revue un siècle de travaux. Ils concluent que le rassissement est un phénomène complexe où plusieurs mécanismes opèrent à la fois. Leur hypothèse la plus plausible : en se formant, les cristaux d'amylopectine piègent des molécules d'eau, qui sont alors retirées au gluten. Ce réseau protéique, moins hydraté, devient plus rigide et contribue au durcissement. Les auteurs reconnaissent avec franchise qu'on ne pouvait rien conclure de plus précis à l'époque.",
+        "La revue de Fadda et de ses collègues, onze ans plus tard, confirme ce tableau et y ajoute la migration de l'eau à l'échelle du pain entier. L'eau se déplace de la mie vers la croûte, qui perd son croustillant et devient caoutchouteuse, tandis que la mie se déshydrate légèrement. Le rassissement combine donc des transformations moléculaires, invisibles à l'œil nu, et des déplacements d'eau entre les différentes parties du pain.",
+        "## Le paradoxe du réfrigérateur",
+        "La vitesse de la rétrogradation dépend fortement de la température, et pas dans le sens qu'on imagine. Selon les travaux de Katz résumés par Hintzer, le rassissement ne se produit presque pas au-dessus de 60 °C ni en dessous de -30 °C, et il est le plus rapide autour du point de congélation. Pour les chimistes, c'est la combinaison de deux effets : le froid favorise l'apparition de nouveaux germes de cristaux, mais il ralentit le mouvement des molécules. Juste au-dessus de 0 °C, les deux se combinent au pire moment.",
+        "En 2011, l'équipe de Juan Francisco Aguirre et María del Pilar Buera, en Argentine, a mesuré ce phénomène sur des pains conservés à 25 °C, 4 °C et -18 °C. À 4 °C, la rétrogradation était la plus rapide des trois conditions. Au congélateur, l'activité de l'eau restait presque constante pendant 23 jours et aucun nouveau cristal ne se formait, seuls les cristaux existants continuant à croître. Les chercheurs ont aussi confirmé que la croûte aspire l'humidité de la mie et accélère son vieillissement. Les valeurs exactes varient selon les recettes et les méthodes de mesure, mais toutes les études vont dans le même sens : le frigo protège des moisissures et abîme la texture.",
+        "## Défaire et retarder le rassissement",
+        "Puisque le rassissement est surtout une cristallisation, la chaleur peut l'annuler. Le chimiste Lindet a montré en 1902 qu'une mie chauffée au-delà de 60 °C, avec suffisamment d'eau, retrouve sa fraîcheur : les cristaux d'amylopectine fondent. C'est le principe du pain passé quelques minutes au four, parfois après avoir été légèrement humidifié. Mais l'amidon recommence aussitôt à se ranger en refroidissant, si bien que le pain ainsi ranimé vieillit ensuite très vite.",
+        "L'industrie cherche plutôt à retarder la rétrogradation. Les matières grasses, certains émulsifiants et surtout des enzymes comme l'amylase maltogénique ralentissent la recristallisation. Cette enzyme raccourcit les branches de l'amylopectine, qui ont alors plus de mal à s'aligner. Des travaux cités par Fadda et ses collègues ont mesuré qu'une telle enzyme réduit nettement le durcissement de la mie au cours d'une semaine de stockage.",
+        "## Ce qu'il faut retenir",
+        "Le pain rassit surtout parce que l'amidon de sa mie, désordonné par la cuisson, se réorganise lentement en cristaux qui piègent l'eau et rigidifient l'ensemble, et non parce qu'il se dessèche. Ce mécanisme, appelé rétrogradation, s'accompagne de déplacements d'eau du gluten vers l'amidon et de la mie vers la croûte. Il est le plus rapide juste au-dessus de 0 °C, ce qui fait du réfrigérateur un mauvais refuge, alors que la congélation le freine fortement. Enfin, il est réversible : au-delà de 60 °C, les cristaux fondent et le pain retrouve un moelleux passager. Les chercheurs s'accordent sur ce schéma général, mais reconnaissent que le poids exact de chaque mécanisme reste discuté."
+      ],
+      "sources": [
+        {
+          "titre": "Bread Staling: Molecular Basis and Control",
+          "media": "Gray et BeMiller, 2003, Comprehensive Reviews in Food Science and Food Safety",
+          "url": "https://doi.org/10.1111/j.1541-4337.2003.tb00011.x"
+        },
+        {
+          "titre": "Effect of storage temperature on starch retrogradation of bread staling",
+          "media": "Aguirre et al., 2011, Starch/Stärke",
+          "url": "https://doi.org/10.1002/star.201100023"
+        },
+        {
+          "titre": "Bread Staling: Updating the View",
+          "media": "Fadda et al., 2014, Comprehensive Reviews in Food Science and Food Safety",
+          "url": "https://doi.org/10.1111/1541-4337.12064"
+        },
+        {
+          "titre": "The staling of bread",
+          "media": "Hintzer, 1950, TNO (Institut central de recherche nutritionnelle, Pays-Bas)",
+          "url": "https://publications.tno.nl/publication/34619203/sHzlYh/hintzer-1950-staling.pdf"
+        }
+      ]
     }
   ]
 }
