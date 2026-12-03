@@ -96,13 +96,15 @@ html, body { margin: 0; overflow-x: clip; }
 /* Fond de page à la couleur du jour : sur iPhone (iOS 26.1+), la zone de l'heure reprend cette couleur */
 html { background: var(--cloth, var(--paper)); }
 body {
-  background: var(--paper); color: var(--ink);
+  background: transparent; color: var(--ink);
   font-family: var(--serif); font-size: 1.125rem; line-height: 1.65;
   font-optical-sizing: auto; -webkit-font-smoothing: antialiased;
 }
 a { color: inherit; }
 button { font: inherit; color: inherit; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+/* Le contenu garde son fond papier sur toute la largeur ; seul le fond de page (html) porte la couleur du jour */
+.band ~ .page { background: var(--paper); box-shadow: 0 0 0 100vmax var(--paper); clip-path: inset(0 -100vmax); padding-bottom: 1px; }
 .page { max-width: 1160px; margin: 0 auto; padding: 0 max(28px, env(safe-area-inset-right, 0px)) 0 max(28px, env(safe-area-inset-left, 0px)); }
 
 /* Le bandeau du jour */
