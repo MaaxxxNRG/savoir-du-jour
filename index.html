@@ -110,7 +110,7 @@ button { font: inherit; color: inherit; }
   background: var(--cloth); color: var(--on-day);
   transition: background-color 0.4s;
   padding-bottom: clamp(36px, 5vw, 64px);
-  padding-top: env(safe-area-inset-top, 0px);
+  padding-top: calc(env(safe-area-inset-top, 0px) + 14px);
 }
 .band :focus-visible { outline-color: var(--on-day); }
 .mast { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding: 20px 0 0; }
@@ -368,6 +368,10 @@ body.dys .toc .tt { line-height: 1.6; letter-spacing: 0.02em; }
 <script>
 try { var m = localStorage.getItem("savoir-mode"); if (m === "light" || m === "dark") document.documentElement.setAttribute("data-mode", m); } catch (e) {}
 </script>
+<script>
+/* Couleur du dernier savoir affiché, posée avant le premier affichage : iOS colore la zone de l'heure d'après le fond de la page au lancement */
+try { var cl = localStorage.getItem("savoir-cloth"); if (cl && /^var\(--[a-z0-9-]+\)$/.test(cl)) document.documentElement.style.setProperty("--cloth", cl); } catch (e) {}
+</script>
 </head>
 <body>
 <header class="band">
@@ -588,6 +592,7 @@ try { var m = localStorage.getItem("savoir-mode"); if (m === "light" || m === "d
     $("dom").textContent = s.domaine;
     document.body.style.setProperty("--cloth", "var(" + colorFor(s.domaine).v + ")");
     document.documentElement.style.setProperty("--cloth", "var(" + colorFor(s.domaine).v + ")");
+    try { localStorage.setItem("savoir-cloth", "var(" + colorFor(s.domaine).v + ")"); } catch (e) {}
     try {
       var day = getComputedStyle(document.body).getPropertyValue("--cloth").trim();
       var tc = document.querySelector('meta[name="theme-color"]');
