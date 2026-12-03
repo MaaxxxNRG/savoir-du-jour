@@ -268,15 +268,19 @@ body.dys .archive .at, body.dys .sources li { line-height: 1.6; letter-spacing: 
 body.dys .archive .section-title { font-size: 1.5rem; }
 
 /* La bibliothèque : des tranches de livres sur une étagère */
-.lib-backdrop { position: fixed; inset: 0; z-index: 20; background: var(--scrim); opacity: 0; visibility: hidden; transition: opacity 0.3s, visibility 0s 0.3s; }
-.lib-backdrop.open { opacity: 1; visibility: visible; transition: opacity 0.3s; }
+/* Fermés, le voile et la bibliothèque sortent complètement de la page (display: none) :
+   sinon Safari iOS 26 les prend pour colorer la zone de l'heure (voile sombre = bande noire). */
+.lib-backdrop { position: fixed; inset: 0; z-index: 20; background: var(--scrim); opacity: 0; display: none; transition: opacity 0.3s, display 0.3s allow-discrete; }
+.lib-backdrop.open { display: block; opacity: 1; }
+@starting-style { .lib-backdrop.open { opacity: 0; } }
 .lib {
   position: fixed; top: 0; bottom: 0; left: 0; z-index: 21; width: min(480px, 94%);
   background: var(--paper); display: flex; flex-direction: column;
-  transform: translateX(-104%); visibility: hidden;
-  transition: transform 0.38s cubic-bezier(.2,.7,.2,1), visibility 0s 0.38s;
+  transform: translateX(-104%); display: none;
+  transition: transform 0.38s cubic-bezier(.2,.7,.2,1), display 0.38s allow-discrete;
 }
-.lib.open { transform: none; visibility: visible; transition: transform 0.38s cubic-bezier(.2,.7,.2,1); }
+.lib.open { display: flex; transform: none; }
+@starting-style { .lib.open { transform: translateX(-104%); } }
 .lib-head { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 4px 10px; padding: 24px 24px 18px; }
 .lib-head h2 { margin: 0; font-family: var(--display); font-weight: 400; font-size: 2.1rem; line-height: 1.05; }
 .lib-head .sub { grid-column: 1 / -1; margin: 0; font-family: var(--sans); font-size: 0.92rem; color: var(--muted); }
