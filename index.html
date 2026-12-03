@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Un savoir de culture générale chaque jour, en trois niveaux de lecture.">
 <meta name="theme-color" content="#1d4fa3">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -93,6 +93,8 @@ body, .tome { --accent: var(--cloth); }
 
 * { box-sizing: border-box; }
 html, body { margin: 0; overflow-x: clip; }
+/* Fond de page à la couleur du jour : sur iPhone (iOS 26.1+), la zone de l'heure reprend cette couleur */
+html { background: var(--cloth, var(--paper)); }
 body {
   background: var(--paper); color: var(--ink);
   font-family: var(--serif); font-size: 1.125rem; line-height: 1.65;
@@ -101,13 +103,14 @@ body {
 a { color: inherit; }
 button { font: inherit; color: inherit; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
-.page { max-width: 1160px; margin: 0 auto; padding: 0 28px; }
+.page { max-width: 1160px; margin: 0 auto; padding: 0 max(28px, env(safe-area-inset-right, 0px)) 0 max(28px, env(safe-area-inset-left, 0px)); }
 
 /* Le bandeau du jour */
 .band {
   background: var(--cloth); color: var(--on-day);
   transition: background-color 0.4s;
   padding-bottom: clamp(36px, 5vw, 64px);
+  padding-top: env(safe-area-inset-top, 0px);
 }
 .band :focus-visible { outline-color: var(--on-day); }
 .mast { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding: 20px 0 0; }
@@ -584,6 +587,7 @@ try { var m = localStorage.getItem("savoir-mode"); if (m === "light" || m === "d
     $("issue").innerHTML = "<strong>N°&nbsp;" + s.n + "</strong><span>" + esc(fmtDate(s.date)) + "</span>";
     $("dom").textContent = s.domaine;
     document.body.style.setProperty("--cloth", "var(" + colorFor(s.domaine).v + ")");
+    document.documentElement.style.setProperty("--cloth", "var(" + colorFor(s.domaine).v + ")");
     try {
       var day = getComputedStyle(document.body).getPropertyValue("--cloth").trim();
       var tc = document.querySelector('meta[name="theme-color"]');
