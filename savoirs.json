@@ -1522,6 +1522,66 @@
           "url": "https://doi.org/10.1890/09-1949.1"
         }
       ]
+    },
+    {
+      "n": 27,
+      "date": "2026-12-11",
+      "domaine": "Art",
+      "titre": "L'« effet Mona Lisa » existe, mais la Joconde ne vous suit pas des yeux",
+      "chapo": "Partout dans la salle, on croirait que son regard nous accompagne. Des psychologues ont mesuré où il se pose vraiment : légèrement à côté de nous.",
+      "chiffre": {
+        "valeur": "15,4°",
+        "legende": "écart moyen entre le regard perçu de la Joconde et le spectateur (Horstmann et Loth, 2019), alors qu'on ne se sent regardé qu'en deçà d'environ 5°"
+      },
+      "court": "On dit souvent que les yeux de la Joconde suivent le visiteur où qu'il se place. Le phénomène porte même son nom : « l'effet Mona Lisa », cette impression qu'un portrait qui regarde droit devant continue de nous fixer quand on se déplace. L'effet est bien réel et connu depuis 1824, quand le savant anglais William Wollaston l'a décrit. Il tient à la géométrie d'une image plate : quand on bouge, le visage peint ne pivote pas, donc un regard dirigé vers l'avant reste dirigé vers nous. Mais le tableau de Léonard de Vinci est-il un bon exemple ? En 2019, deux psychologues de l'université de Bielefeld, Gernot Horstmann et Sebastian Loth, ont demandé à 24 volontaires d'indiquer sur une règle l'endroit exact où la Joconde regardait. Résultat : en moyenne 15,4 degrés à droite du spectateur, bien au-delà des 5 degrés environ sous lesquels on a le sentiment d'être regardé. Une équipe milanaise a nuancé ce verdict en 2022 : vue de loin, la Joconde semble bien nous fixer, mais de près son regard devient ambigu. L'effet existe donc, mais le tableau qui lui a donné son nom n'en est pas le champion.",
+      "detaille": [
+        "Devant le portrait peint par Léonard de Vinci au début du XVIe siècle, beaucoup de visiteurs du Louvre ont la même impression : où que l'on se tienne, la dame aux mains croisées semble nous regarder. Cette sensation a donné son nom à un phénomène bien étudié en psychologie de la perception, l'« effet Mona Lisa ». Avec un portrait, une photographie ou une affiche, si la personne représentée regardait l'objectif ou le peintre, le spectateur se sent visé quelle que soit sa position dans la pièce.",
+        "Le savant anglais William Hyde Wollaston l'a expliqué dès 1824, dans un article de la Royal Society. Il y montrait, dessins à l'appui, qu'une même paire d'yeux semble regarder le lecteur ou à côté de lui selon l'orientation du nez et du visage qui l'entourent. La direction d'un regard ne se lit donc pas seulement dans la pupille : le cerveau combine la position de l'iris dans l'œil et l'orientation de la tête. En 2020, Heiko Hecht et ses collègues de l'université de Mayence ont repris les dessins de Wollaston avec 18 observateurs : en ajoutant un nez, des cheveux ou un contour de tête tournés vers un côté, sans toucher aux yeux, ils ont déplacé le regard perçu de près de 20 degrés.",
+        "Pourquoi un portrait semble-t-il nous suivre ? Parce qu'une image est plate. Quand on se décale devant une vraie personne, on découvre son visage sous un autre angle et on voit que ses yeux ne sont plus tournés vers nous. Devant un tableau, rien de tel : le visage peint est seulement un peu compressé, l'iris reste centré dans l'œil et la tête reste de face. Le cerveau en conclut que le regard vise toujours le spectateur. En 2014, Hecht et deux collègues ont montré que cet effet résiste à une inclinaison simulée de l'image d'environ 70 degrés, et à une inclinaison réelle d'un peu moins de 40 degrés.",
+        "Restait à vérifier le cas du tableau éponyme. En 2019, Gernot Horstmann et Sebastian Loth, de l'université de Bielefeld en Allemagne, ont publié dans la revue i-Perception une expérience simple. Vingt-quatre participants voyaient sur un écran le visage de la Joconde, plus ou moins agrandi. Entre eux et l'écran, un mètre de menuisier était posé à deux distances successives. La consigne : indiquer le chiffre de la règle que la Joconde regardait. Avec deux points sur la ligne du regard, on peut calculer sa direction.",
+        "Le résultat est net : le regard perçu passe en moyenne 15,4 degrés à droite du spectateur. Or des travaux antérieurs ont établi qu'on se sent regardé seulement si l'écart reste inférieur à 5 degrés environ de part et d'autre. La taille de l'image ne changeait rien. Les auteurs concluent que l'effet Mona Lisa existe bel et bien, mais qu'il ne s'applique pas à la Joconde elle-même, dont l'œil se pose un peu à côté de nous.",
+        "La question n'est pourtant pas close. En 2022, une équipe menée par Daniele Zavagno, de l'université de Milan-Bicocca, a montré une reproduction imprimée du tableau à 30 personnes placées de 55 centimètres à plus de 7 mètres. De loin, la plupart jugeaient que la Joconde les fixait ; de près, les réponses se partageaient. Dans une seconde expérience, ceux qui ne voyaient que les yeux estimaient le plus souvent qu'elle ne les regardait pas, tandis que ceux qui voyaient toute la tête étaient divisés. Pour ces chercheurs, son regard est ambigu, bien plus que son célèbre sourire.",
+        "Ces deux études ne mesurent d'ailleurs pas la même chose : l'une calcule une direction précise sur une règle, l'autre recueille un sentiment par oui ou par non. Toutes deux reposent sur de petits échantillons. Elles convergent toutefois sur un point : un regard peint se lit avec tout le visage, la distance et nos propres attentes."
+      ],
+      "analyse": [
+        "## Une impression vieille comme les portraits",
+        "Les visiteurs des musées ont toujours raconté la même expérience : certains portraits semblent tourner les yeux vers eux à mesure qu'ils traversent la salle. Pour les chercheurs en perception, ce phénomène est un cas d'école, car il révèle la manière dont notre cerveau reconstruit en trois dimensions une scène représentée sur une surface plane. Son nom courant, « effet Mona Lisa », rend hommage au tableau le plus célèbre du monde, peint par Léonard de Vinci et conservé au Louvre. L'histoire est savoureuse : quand des psychologues ont enfin mesuré ce que l'on voit vraiment dans ce tableau, ils ont trouvé que la Joconde était un mauvais exemple de son propre effet.",
+        "## Wollaston et les yeux qui changent de cible",
+        "L'explication scientifique remonte à 1824. William Hyde Wollaston, chimiste et physicien anglais, publie cette année-là dans les Philosophical Transactions de la Royal Society un court article sur la direction apparente des yeux dans un portrait. Ses planches montrent une même paire d'yeux, identique au trait près, insérée dans des visages dont le nez est tourné d'un côté ou de l'autre. Selon le cas, ces yeux semblent fixer le lecteur ou regarder ailleurs. Wollaston en tire une conclusion que la psychologie moderne a confirmée : le cerveau juge la direction d'un regard en combinant deux informations, l'orientation de la tête et la position de l'iris dans l'œil. Il propose aussi une explication géométrique de l'impression d'être suivi par un portrait.",
+        "En 2020, Heiko Hecht, Stefanie Siebrand et Sven Thönes, de l'université de Mayence, ont quantifié cette « illusion de Wollaston » dans la revue Perception. Ils ont présenté à 18 observateurs onze variantes des dessins d'origine, les yeux restant strictement identiques. Vus seuls, ces yeux semblaient regarder presque droit devant, à 1,5 degré près. L'ajout de l'orbite, puis des cheveux et d'un nez orientés vers la droite, poussait le regard perçu de plus en plus loin, jusqu'à près de 20 degrés. Ces effets s'additionnent, et ils suffisent à faire entrer ou sortir un regard de la petite zone où l'on se sent observé.",
+        "## La géométrie d'une image plate",
+        "Pourquoi un portrait nous suit-il ? Devant une personne réelle, se déplacer change le point de vue : on voit son visage de trois quarts et ses yeux tournés ailleurs. Une image plate ne se comporte pas ainsi. Si l'on se décale, le visage peint est seulement aplati, comme une fenêtre vue de biais. L'iris reste au centre de l'œil, la tête reste de face, et ces indices disent au cerveau que le regard vise toujours le spectateur. Le psychologue Dejan Todorović a formalisé cette explication géométrique en 2006.",
+        "L'effet est remarquablement robuste. En 2014, Heiko Hecht, Evgenia Boyarskaya et Akiyoshi Kitaoka l'ont testé en inclinant des images, soit à l'écran par simulation, soit physiquement sur un plateau tournant. Avec une inclinaison simulée, photographies et dessins gardaient le contact visuel jusqu'à environ 70 degrés, la photographie tenant mieux que le dessin et le dessin mieux qu'un simple smiley. Avec une vraie rotation de l'image, l'effet cédait vers 38 degrés en moyenne. Il apparaissait aussi avec des boîtes dessinées, qui semblaient pointer vers l'observateur jusqu'à 45 degrés environ, mais les visages restaient nettement plus robustes. Pour les auteurs, notre système visuel semble particulièrement réglé pour les regards.",
+        "## La Joconde passée à la règle",
+        "Encore fallait-il vérifier que la Joconde produit bien cet effet. En 2019, Gernot Horstmann et Sebastian Loth, de l'université de Bielefeld, ont publié dans i-Perception une étude au titre malicieux : les scientifiques la voient les regarder, alors qu'elle ne le fait pas. Ils remarquaient que de nombreux articles affirment que Mona Lisa fixe le spectateur sans jamais l'avoir vérifié. Leurs 24 participants voyaient son visage sur un écran, à différents agrandissements, parfois limité aux yeux et au nez. Une règle de deux mètres était placée entre eux et l'écran, à deux distances. Chacun indiquait quel chiffre la Joconde regardait. En reliant les deux points obtenus, on retrouve la ligne du regard et son angle.",
+        "Verdict : en moyenne, la Joconde regarde 15,4 degrés à droite du spectateur. Or le « cône du regard », c'est-à-dire la marge dans laquelle on se sent regardé, ne dépasse guère 5 degrés de chaque côté selon des mesures antérieures de Hecht et d'un collègue. L'agrandissement de l'image ne modifiait pas le résultat. Les auteurs concluent que l'effet existe, mais pas avec Mona Lisa, et rappellent que le sentiment d'être regardé peut être influencé par ce que l'on croit.",
+        "## Un débat qui reste ouvert",
+        "Tout le monde n'est pas convaincu. En 2022, Daniele Zavagno, Rossana Actis-Grosso et Olga Daneyko ont publié dans Frontiers in Human Neuroscience une étude qui mesure autre chose : le sentiment d'être fixé. Trente personnes regardaient une reproduction imprimée du tableau à six distances, de 55 centimètres à plus de 7 mètres. De loin, la majorité répondait que la Joconde les regardait ; de près, les avis se partageaient. Dans une seconde expérience menée avec 41 étudiants, ceux qui ne voyaient que les yeux jugeaient le plus souvent qu'elle ne les fixait pas, ceux qui voyaient toute la tête étaient divisés. Les deux groupes, en revanche, trouvaient que ses yeux souriaient. Les auteurs y voient un regard ambigu, dont la lecture dépend de la distance et du contexte. Les deux approches ont leurs limites : petits échantillons, étudiants d'une seule université, reproductions plutôt que l'original derrière sa vitre.",
+        "## Ce qu'il faut retenir",
+        "L'effet Mona Lisa est réel et bien compris : une image plate conserve les indices du regard, l'iris centré et la tête de face, quel que soit l'endroit d'où on la regarde, si bien qu'un portrait qui fixe le peintre semble nous suivre dans la pièce. Wollaston l'avait expliqué dès 1824 et les expériences modernes l'ont confirmé et chiffré. Mais la Joconde n'en est sans doute pas la meilleure illustration : mesuré sur une règle, son regard passe à côté de nous, même si, de loin, beaucoup de gens se sentent observés. La leçon dépasse la peinture : ce que l'on voit dépend aussi de ce que l'on s'attend à voir."
+      ],
+      "sources": [
+        {
+          "titre": "The Mona Lisa Illusion—Scientists See Her Looking at Them Though She Isn't",
+          "media": "Horstmann et Loth, 2019, i-Perception",
+          "url": "https://doi.org/10.1177/2041669518821702"
+        },
+        {
+          "titre": "Looking Into Mona Lisa's Smiling Eyes: Allusion to an Illusion",
+          "media": "Zavagno, Actis-Grosso et Daneyko, 2022, Frontiers in Human Neuroscience",
+          "url": "https://doi.org/10.3389/fnhum.2022.878288"
+        },
+        {
+          "titre": "The Mona Lisa effect: Testing the limits of perceptual robustness vis-à-vis slanted images",
+          "media": "Hecht, Boyarskaya et Kitaoka, 2014, Psihologija",
+          "url": "https://doi.org/10.2298/PSI1403287H"
+        },
+        {
+          "titre": "Quantifying the Wollaston Illusion",
+          "media": "Hecht, Siebrand et Thönes, 2020, Perception",
+          "url": "https://doi.org/10.1177/0301006620915421"
+        }
+      ]
     }
   ]
 }
