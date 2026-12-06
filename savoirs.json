@@ -1582,6 +1582,65 @@
           "url": "https://doi.org/10.1177/0301006620915421"
         }
       ]
+    },
+    {
+      "n": 28,
+      "date": "2026-12-12",
+      "domaine": "Sociologie",
+      "titre": "Les « six degrés de séparation » : ce que l'expérience de Milgram a vraiment mesuré",
+      "chapo": "Une simple lettre confiée à des inconnus du Nebraska devait atteindre un agent de change de Boston. Ce que racontent vraiment les chiffres de cette expérience célèbre, et ce que les données de Facebook ont montré cinquante ans plus tard.",
+      "chiffre": {
+        "valeur": "5,2",
+        "legende": "intermédiaires en moyenne dans les 64 chaînes de lettres arrivées à destination (Travers et Milgram, 1969)"
+      },
+      "court": "On répète que chaque habitant de la planète n'est qu'à « six poignées de main » de n'importe quel autre. L'idée vient d'une expérience menée par le psychologue américain Stanley Milgram et publiée en 1969 avec Jeffrey Travers. Ils ont confié un dossier à 296 personnes, surtout au Nebraska, avec une consigne : le faire parvenir à un agent de change de la région de Boston, mais seulement en l'envoyant à quelqu'un que l'on connaît par son prénom, qui le transmet à son tour. Sur 217 dossiers réellement envoyés, 64 sont arrivés, après 5,2 intermédiaires en moyenne, d'où les « six degrés ». Ce résultat cache pourtant une fragilité : plus de sept chaînes sur dix se sont perdues en route, et les participants n'étaient pas tirés au hasard. En 2003, une expérience par courriel menée par l'université Columbia avec plus de 60 000 volontaires a retrouvé un ordre de grandeur voisin, entre cinq et sept étapes. Puis, en 2012, le calcul exact sur 721 millions de comptes Facebook a donné une distance moyenne de 4,74 liens. Le monde est petit, mais tout le monde n'y est pas aussi bien relié.",
+      "detaille": [
+        "Dans les années 1960, une question intrigue les sociologues et les mathématiciens : combien de relations faut-il enchaîner pour relier deux inconnus pris au hasard ? Le psychologue Stanley Milgram, alors à Harvard, décide de la tester sur le terrain plutôt que sur le papier. Son protocole est publié en 1969 dans la revue Sociometry, cosigné avec Jeffrey Travers. Le principe est d'une simplicité désarmante : une chaîne de lettres, mais à destination unique.",
+        "La cible est un agent de change qui habite Sharon, une petite ville de la banlieue de Boston, et travaille dans le centre. Les points de départ sont 296 volontaires : une centaine d'habitants du Nebraska recrutés au hasard, cent autres choisis parmi des détenteurs d'actions de grandes entreprises, et cent habitants de la région de Boston. Chacun reçoit un dossier avec le nom de la cible, quelques informations sur elle et une règle stricte : on ne peut l'envoyer qu'à une connaissance personnelle, appelée par son prénom, qui semble plus proche du but. Chaque maillon renvoie aussi une carte aux chercheurs, ce qui permet de reconstituer le trajet.",
+        "Sur les 296 dossiers, 217 sont réellement partis et 64 ont atteint l'agent de change, soit environ 29 % des envois. Les chaînes complètes comptent en moyenne 5,2 intermédiaires. Les différences entre groupes sont nettes sur la longueur : 5,7 intermédiaires en partant du Nebraska tiré au hasard, 5,4 pour les actionnaires, 4,4 seulement en partant de Boston. Ajoutez la cible elle-même, et l'on obtient environ six étapes : la formule « six degrés de séparation » était née, même si Milgram ne l'a jamais employée.",
+        "Le détail des trajets est encore plus parlant. Les 64 chaînes réussies ne sont pas arrivées par 64 chemins indépendants : elles sont passées par seulement 26 personnes au dernier maillon. Un marchand de vêtements de Sharon a remis à lui seul 16 dossiers à la cible, et deux courtiers bostoniens en ont transmis 15 autres. Trois personnes ont donc assuré près de la moitié des arrivées. Les chercheurs notent aussi que les participants choisissaient surtout des proches de même sexe et de même milieu professionnel.",
+        "La formule elle-même est plus ancienne. Dès 1929, l'écrivain hongrois Frigyes Karinthy imaginait, dans une nouvelle intitulée « Chaînons », des personnages pariant qu'ils pouvaient relier n'importe quel habitant du globe en passant par cinq connaissances au plus. L'expression « six degrés de séparation » s'est popularisée bien plus tard, avec une pièce de théâtre de John Guare jouée en 1990.",
+        "En 2002, la psychologue Judith Kleinfeld, de l'université d'Alaska, a fouillé les archives de Milgram conservées à Yale. Elle y a trouvé une première tentative non publiée, partie de Wichita, au Kansas : seuls 3 dossiers sur 60 étaient arrivés à destination. Elle souligne aussi que les volontaires avaient souvent été recrutés par petite annonce ou sur des fichiers d'actionnaires, donc plus aisés et mieux connectés que la moyenne. Pour elle, les données dessinent un monde fragmenté par la classe sociale et l'origine, plutôt qu'un village planétaire.",
+        "Les expériences suivantes ont pourtant confirmé l'ordre de grandeur. En 2003, Peter Dodds, Roby Muhamad et Duncan Watts, de l'université Columbia, ont demandé à plus de 60 000 internautes d'atteindre par courriel 18 cibles réparties dans 13 pays. Seules 384 chaînes ont abouti, mais en corrigeant les abandons, ils estiment la longueur médiane entre cinq et sept étapes. En 2012, une équipe de Facebook et de l'université de Milan a calculé les distances entre 721 millions de comptes actifs : 4,74 liens en moyenne, soit 3,74 intermédiaires."
+      ],
+      "analyse": [
+        "## Une question de mathématiciens devenue expérience",
+        "Avant d'être une expérience, le « petit monde » était un problème théorique. À la fin des années 1950, le politologue Ithiel de Sola Pool et le mathématicien Manfred Kochen s'étaient demandé combien de relations séparaient deux personnes prises au hasard, dans un manuscrit qui a circulé pendant vingt ans sans trancher la question. Stanley Milgram, connu par ailleurs pour ses travaux sur l'obéissance, a contourné la difficulté : au lieu de cartographier toutes les amitiés d'un pays, il a observé des chemins réels, tracés par les participants eux-mêmes. Cette idée fait encore l'originalité de son protocole. Elle a aussi une conséquence que l'on oublie souvent : l'expérience ne mesure pas la distance la plus courte entre deux personnes, mais celle que des gens ordinaires parviennent à trouver avec des informations partielles.",
+        "## Ce que disent vraiment les chiffres de 1969",
+        "L'article de Jeffrey Travers et Stanley Milgram, paru dans Sociometry, donne des résultats précis. Sur 296 dossiers préparés, 217 ont été mis en circulation et 64 ont atteint l'agent de change de Sharon, soit environ 29 % des envois et 22 % des dossiers prévus. Les chaînes réussies comptent en moyenne 5,2 intermédiaires. Le chiffre varie selon le point de départ : 5,7 pour les habitants du Nebraska tirés au hasard, 5,4 pour les actionnaires du même État, 4,4 pour les habitants de la région de Boston. La proximité géographique raccourcit donc nettement les chemins, alors que le fait de posséder des actions ne change pas grand-chose à la longueur. Les auteurs montrent aussi que les chaînes passées par le milieu financier de Boston étaient plus courtes que celles arrivées par la ville où habitait la cible. Deux stratégies se dessinaient, l'une géographique, l'autre professionnelle.",
+        "Autre observation, moins connue : l'entonnoir. Près de la moitié des arrivées sont passées par trois personnes seulement, dont un marchand de vêtements de Sharon qui a remis 16 dossiers à la cible. Les chemins convergent vers quelques individus très connectés, ce qui signifie que la petitesse du monde repose en partie sur des « carrefours » humains.",
+        "## Les angles morts de l'expérience",
+        "En 2002, Judith Kleinfeld, psychologue à l'université d'Alaska, publie dans la revue Society une relecture critique fondée sur les archives de Milgram à Yale. Elle y découvre une première étude, jamais publiée, lancée depuis Wichita, au Kansas : 3 dossiers sur 60 seulement avaient atteint leur destinataire, après 8 intermédiaires en moyenne. Elle relève aussi des biais de recrutement : des volontaires attirés par une annonce, sans doute sociables et confiants, et des fichiers d'actionnaires achetés, donc des personnes plutôt aisées. Elle cite enfin une étude de Korte et Milgram en 1970, où les chaînes destinées à des cibles noires aboutissaient beaucoup moins souvent que celles visant des cibles blanches, environ 13 % contre 33 %. Sa conclusion est forte : la majorité des chaînes n'arrivent jamais, et les connexions sont très inégalement réparties selon la classe sociale et l'origine. Il faut noter qu'un abandon ne prouve pas l'absence de chemin, car beaucoup de gens jettent simplement le courrier. C'est justement ce que les études suivantes ont tenté de corriger.",
+        "## La confirmation par le courriel puis par les données massives",
+        "En 2003, Peter Dodds, Roby Muhamad et Duncan Watts, de l'université Columbia, publient dans Science une version mondiale de l'expérience. Plus de 60 000 internautes inscrits devaient atteindre par courriel l'une de 18 cibles situées dans 13 pays. Le taux d'abandon a été massif, avec seulement 384 chaînes complètes. Les chercheurs ont donc modélisé les pertes à chaque étape pour estimer ce qu'auraient donné des chaînes sans abandon : une longueur médiane de cinq à sept étapes, selon la distance entre point de départ et cible. Leur analyse montre aussi que les chaînes réussies empruntaient plutôt des liens professionnels et des relations de force moyenne ou faible, et qu'elles n'avaient pas besoin de personnes exceptionnellement connectées. Ce résultat nuance l'importance des « carrefours » observée en 1969.",
+        "En 2012, Lars Backstrom, Johan Ugander et leurs collègues de Facebook et de l'université de Milan ont pris le problème par l'autre bout. Au lieu de suivre des chemins trouvés par des humains, ils ont calculé les plus courts chemins entre 721 millions de comptes actifs reliés par 69 milliards d'amitiés. La distance moyenne obtenue est de 4,74 liens, soit 3,74 intermédiaires. Ce chiffre ne contredit pas Milgram : il mesure le chemin optimal, alors que ses participants cherchaient à l'aveugle, et il concerne un réseau en ligne qui ne reflète pas toutes les relations réelles.",
+        "## Pourquoi le monde est petit",
+        "L'explication théorique est venue en 1998 dans la revue Nature. Duncan Watts et Steven Strogatz ont montré qu'il suffit d'ajouter quelques liens aléatoires à un réseau très local, où chacun ne connaît que ses voisins, pour que les distances s'effondrent tout en conservant des groupes d'amis soudés. Ils ont retrouvé cette architecture dans le système nerveux d'un ver, le réseau électrique de l'ouest des États-Unis et les collaborations entre acteurs de cinéma. Nos réseaux sociaux ressemblent à cela : des cercles serrés, reliés par quelques ponts, comme un cousin parti à l'étranger ou un collègue venu d'une autre région.",
+        "## Ce qu'il faut retenir",
+        "Le chiffre six vient d'une moyenne de 5,2 intermédiaires mesurée sur 64 chaînes réussies en 1969, avec des participants qui n'étaient pas représentatifs et une majorité de dossiers perdus. Les études par courriel, puis le calcul exhaustif sur Facebook, ont confirmé que la distance typique entre deux personnes est bien de quelques liens seulement. Mais deux nuances restent essentielles : il existe une différence entre l'existence d'un chemin et la capacité à le trouver, et la proximité n'est pas la même pour tous. Le petit monde est une réalité mathématique, inégalement partagée."
+      ],
+      "sources": [
+        {
+          "titre": "An Experimental Study of the Small World Problem",
+          "media": "Travers et Milgram, 1969, Sociometry",
+          "url": "https://doi.org/10.2307/2786545"
+        },
+        {
+          "titre": "An Experimental Study of Search in Global Social Networks",
+          "media": "Dodds, Muhamad et Watts, 2003, Science",
+          "url": "https://doi.org/10.1126/science.1081058"
+        },
+        {
+          "titre": "Four Degrees of Separation",
+          "media": "Backstrom, Boldi, Rosa, Ugander et Vigna, 2012, ACM Web Science Conference (prépublication arXiv)",
+          "url": "https://doi.org/10.48550/arXiv.1111.4570"
+        },
+        {
+          "titre": "The small world problem",
+          "media": "Kleinfeld, 2002, Society",
+          "url": "https://doi.org/10.1007/BF02717530"
+        }
+      ]
     }
   ]
 }
