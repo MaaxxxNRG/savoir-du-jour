@@ -1755,6 +1755,65 @@
           "url": "https://doi.org/10.1016/j.jmbbm.2025.106935"
         }
       ]
+    },
+    {
+      "n": 31,
+      "date": "2026-12-15",
+      "domaine": "Zoologie",
+      "titre": "Les éléphants s'appellent par leur « prénom », sans imiter la voix de l'autre",
+      "chapo": "En analysant des centaines de grondements enregistrés au Kenya, une équipe a montré que les éléphants d'Afrique désignent chaque congénère par un appel qui lui est propre. Un procédé qu'on croyait réservé au langage humain.",
+      "chiffre": {
+        "valeur": "27,5 %",
+        "legende": "des appels dont un algorithme a deviné le destinataire, contre 8 % attendus par le seul hasard"
+      },
+      "court": "En juin 2024, une équipe menée par Michael Pardo, de l'université d'État du Colorado, a publié dans Nature Ecology & Evolution un résultat étonnant : les éléphants d'Afrique s'interpellent avec des appels qui fonctionnent comme des prénoms. Les chercheurs ont rassemblé 469 grondements, ces sons graves que les éléphants émettent pour rester en contact, enregistrés dans deux réserves du Kenya, Amboseli et Samburu. Pour chacun, on savait qui appelait et qui répondait. Un programme d'apprentissage automatique, nourri uniquement de la forme acoustique des sons, a réussi à deviner le destinataire dans 27,5 % des cas, contre 8 % par hasard. Puis l'équipe a diffusé des enregistrements à 17 éléphants sauvages : ils s'approchaient plus vite et répondaient davantage quand l'appel leur était adressé. Le plus surprenant est ailleurs. Les dauphins, eux aussi, s'appellent, mais en copiant le sifflement propre de l'autre. Les éléphants, au contraire, ne semblent pas imiter la voix de celui qu'ils appellent : leur « prénom » serait une étiquette arbitraire, comme les nôtres. Les auteurs restent prudents : le signal est faible, l'échantillon modeste, et personne ne sait encore isoler le « nom » dans le son.",
+      "detaille": [
+        "Donner un nom à quelqu'un paraît banal, mais c'est un exploit cognitif. Un prénom humain n'a aucun rapport sonore avec la personne qu'il désigne : « Camille » ne ressemble ni à la voix ni à l'apparence de Camille. Les linguistes parlent d'étiquette arbitraire. Pendant longtemps, on pensait que ce procédé n'existait que chez notre espèce. Pour parler de « nom » chez un animal, il faut donc un appel propre au destinataire, reconnu par lui, et qui ne soit pas une simple copie de sa voix.",
+        "Chez les animaux, on connaissait des cas voisins. En 2013, Stephanie King et Vincent Janik, de l'université de St Andrews, ont publié dans la revue PNAS une expérience menée sur des grands dauphins sauvages au large de l'Écosse. Chaque dauphin possède un « sifflement signature », appris dans sa jeunesse, qui annonce son identité. Quand les chercheurs diffusaient une copie synthétique de ce sifflement, le dauphin concerné répondait en émettant le sien dans huit cas sur douze, en deux secondes environ. Avec un sifflement d'un autre membre de la population, les réponses étaient rares. Mais ici, appeler quelqu'un revient à imiter sa signature : ce n'est donc pas un nom arbitraire.",
+        "L'équipe de Michael Pardo, avec l'association Save the Elephants et le programme ElephantVoices, s'est demandé si les éléphants faisaient mieux. Elle a réuni 469 grondements émis par 101 éléphants vers 117 destinataires. Les plus anciens avaient été enregistrés à Amboseli entre 1986 et 2006, les plus récents à Samburu entre 2019 et 2022. Les chercheurs n'ont gardé que trois contextes : les appels de contact, lancés à un congénère éloigné, les salutations lors des retrouvailles, et les appels d'une mère ou d'une nourrice à un petit. Selon l'université, cela représente environ quatorze mois de terrain intensif répartis sur quatre ans.",
+        "Chaque grondement a été découpé en mesures acoustiques, comme la répartition de l'énergie selon les fréquences, jusqu'à 500 hertz. Un algorithme de type « forêt aléatoire » devait ensuite deviner à qui s'adressait l'appel. Il a vu juste dans 27,5 % des cas. Pour savoir ce que donnerait le hasard, l'équipe a mélangé les étiquettes des destinataires et relancé le calcul : on tombe alors à 8 % en moyenne. La différence est nette, même si l'essentiel du son ne dépend pas du destinataire.",
+        "Restait à vérifier que les éléphants eux-mêmes perçoivent cette information. À Samburu, les chercheurs ont fait entendre à 17 animaux deux enregistrements d'un même congénère : l'un adressé à l'éléphant testé, l'autre à un tiers. Face à l'appel qui leur était destiné, les éléphants s'approchaient plus vite du haut-parleur, répondaient plus tôt et vocalisaient davantage. Leur réaction à l'autre appel était bien plus discrète.",
+        "Le résultat le plus frappant tient à l'absence d'imitation. Les appels qui ressemblaient aux grondements du destinataire n'étaient pas mieux identifiés que les autres. Les éléphants ne recopieraient donc pas la voix de celui qu'ils appellent, contrairement aux dauphins ou aux perroquets. Quelques semaines plus tard, en août 2024, une équipe de l'Université hébraïque de Jérusalem a décrit dans Science un comportement comparable chez de petits singes, les ouistitis, qui utilisent des cris propres à chaque partenaire.",
+        "Les auteurs soulignent eux-mêmes les limites. Le jeu de données est petit, avec peu d'appels par destinataire. On ignore quelle partie du grondement porte le « nom ». Et lorsqu'on demande à l'algorithme de reconnaître un destinataire à partir d'appels lancés par des éléphants qu'il n'a jamais entendus, il échoue : rien ne prouve encore que toute la famille utilise le même nom."
+      ],
+      "analyse": [
+        "## Ce que nommer veut dire",
+        "Dans le langage humain, la plupart des mots sont arbitraires. Rien dans le son « chien » n'évoque l'animal, et c'est justement ce qui rend les langues si puissantes : on peut désigner une chose qui ne fait aucun bruit, ou une personne absente, sans avoir à l'imiter. Les prénoms sont l'exemple le plus pur de ce mécanisme. Ils servent à attirer l'attention d'un individu précis au milieu d'un groupe. Chercher des prénoms chez les animaux revient donc à chercher l'un des ingrédients de base du langage. Pour l'établir, il faut réunir trois conditions : un appel doit varier selon son destinataire, le destinataire doit reconnaître qu'on s'adresse à lui, et l'étiquette ne doit pas se contenter de copier un son déjà associé à lui.",
+        "## Les précédents : dauphins et perroquets",
+        "Les grands dauphins remplissent les deux premières conditions. Leurs sifflements signatures, mis au point dans les premiers mois de vie grâce à l'apprentissage vocal, portent l'identité dans la forme de leur modulation et non dans le timbre de la voix. L'expérience de Stephanie King et Vincent Janik, publiée en 2013 dans PNAS, l'a montré en mer : des groupes sauvages de l'est de l'Écosse répondaient presque immédiatement quand on leur diffusait une copie de leur propre signature, et réagissaient très peu à des sifflements familiers appartenant à d'autres. Certains perroquets procèdent de façon similaire. Mais dans les deux cas, on appelle l'autre en imitant le signal qu'il émet lui-même. C'est une étiquette, certes, mais pas arbitraire. La troisième condition manquait.",
+        "## Une enquête acoustique sur trente-six ans",
+        "L'étude de Michael Pardo et de ses collègues, parue en juin 2024 dans Nature Ecology & Evolution, s'appuie sur un patrimoine rare : des décennies d'observation de familles d'éléphants identifiées une à une. Les enregistrements d'Amboseli, réalisés par Joyce Poole et Cynthia Moss entre 1986 et 2006, ont été complétés par une campagne à Samburu entre 2019 et 2022. Sur le terrain, il fallait noter qui grondait et qui répondait ou réagissait, ce qui n'est possible qu'avec des animaux bien connus. Les grondements sont des sons très graves, dont une partie descend sous le seuil de l'audition humaine, et qui permettent aux éléphants de coordonner leurs déplacements sur de longues distances. Les chercheurs les ont transformés en séries de mesures sur la répartition de l'énergie entre 0 et 500 hertz, puis ont confié ces données à un algorithme d'apprentissage automatique. Une seconde méthode de description du son, couramment utilisée en reconnaissance de la parole, a donné des résultats comparables.",
+        "## Des résultats nets, mais un signal ténu",
+        "L'algorithme a reconnu le destinataire dans 27,5 % des cas, soit environ trois fois et demie le score obtenu en brouillant les données, autour de 8 %. Ce chiffre peut sembler modeste, mais il signifie que le son d'un appel contient une information sur la personne visée. Les détails sont instructifs. Les appels de contact et ceux adressés aux petits étaient bien mieux classés que les salutations, ce qui est logique : on a besoin de nommer quelqu'un quand il est loin ou qu'il faut le faire venir, moins quand il est déjà là. Les femelles adultes semblaient utiliser les noms plus nettement que les jeunes, ce qui suggère un apprentissage progressif. L'expérience de diffusion à Samburu a apporté la preuve comportementale : les 17 éléphants testés réagissaient plus vivement à un appel qui leur était destiné qu'à un appel du même congénère adressé à un autre.",
+        "## Arbitraire ou pas ? Le point qui fait débat",
+        "La conclusion la plus forte de l'étude repose sur un résultat négatif : les appels ressemblant à la voix du destinataire n'étaient pas mieux identifiés que les autres. Les auteurs en déduisent que les éléphants n'imitent pas la personne qu'ils appellent. Ils reconnaissent toutefois qu'une conclusion définitive exigerait de connaître tout le répertoire vocal de chaque individu. Autre zone d'ombre : quand l'algorithme doit reconnaître un destinataire à partir de la voix d'éléphants qu'il n'a pas étudiés, il ne fait pas mieux que le hasard. On ne sait donc pas si un même éléphant porte un nom commun à toute sa famille, comme chez nous, ou si chaque appelant emploie son propre surnom. Chez les ouistitis, l'équipe de David Omer, à Jérusalem, a observé en 2024 dans Science que les membres d'une même famille utilisaient des étiquettes semblables pour un même individu. Ce travail, mené sur dix singes en captivité, a été discuté par d'autres chercheurs, et ses auteurs ont publié une réponse en 2025 : le débat sur ce que recouvre exactement un « nom » animal reste ouvert.",
+        "## Pourquoi chez les éléphants ?",
+        "Les éléphants vivent dans des sociétés dites de fission-fusion : les familles se séparent pour se nourrir, parfois à des kilomètres, puis se retrouvent. Appeler un individu précis plutôt que tout le groupe y présente un avantage évident. Les auteurs relèvent aussi que les éléphants font partie des rares mammifères capables d'apprendre à produire des sons nouveaux, une aptitude dont on ignorait jusqu'ici l'usage dans la nature. Comme les lignées des éléphants, des primates et des cétacés se sont séparées il y a 90 à 100 millions d'années, ces capacités seraient apparues plusieurs fois de manière indépendante, sous la pression d'une vie sociale complexe.",
+        "## Ce qu'il faut retenir",
+        "Les éléphants d'Afrique semblent désigner chacun de leurs proches par un appel particulier, que le destinataire reconnaît, et sans copier sa voix, ce qui rapproche ce système des prénoms humains. Le résultat repose sur une analyse soignée de 469 grondements et sur une expérience menée avec des animaux sauvages, mais le signal reste faible et le « nom » n'a pas encore été isolé dans le son. Les prochaines étapes consisteront à le localiser, à vérifier qu'il est partagé par toute la famille et à chercher si les éléphants nomment aussi des lieux ou des ressources."
+      ],
+      "sources": [
+        {
+          "titre": "African elephants address one another with individually specific name-like calls",
+          "media": "Pardo et al., 2024, Nature Ecology & Evolution",
+          "url": "https://doi.org/10.1038/s41559-024-02420-w"
+        },
+        {
+          "titre": "Bottlenose dolphins can use learned vocal labels to address each other",
+          "media": "King & Janik, 2013, PNAS",
+          "url": "https://doi.org/10.1073/pnas.1304459110"
+        },
+        {
+          "titre": "Vocal labeling of others by nonhuman primates",
+          "media": "Oren et al., 2024, Science",
+          "url": "https://doi.org/10.1126/science.adp3757"
+        },
+        {
+          "titre": "Elephants have names for each other like people do, new study shows",
+          "media": "Colorado State University",
+          "url": "https://warnercnr.source.colostate.edu/elephants-have-names-like-people"
+        }
+      ]
     }
   ]
 }
