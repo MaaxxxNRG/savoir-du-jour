@@ -1814,6 +1814,63 @@
           "url": "https://warnercnr.source.colostate.edu/elephants-have-names-like-people"
         }
       ]
+    },
+    {
+      "n": 32,
+      "date": "2026-12-16",
+      "domaine": "Psychologie",
+      "titre": "L'« effet Mozart » ne rend pas plus intelligent : ce que trente ans d'études ont montré",
+      "chapo": "En 1993, une page de Nature laissait croire qu'écouter Mozart faisait gagner des points de QI. Les études suivantes ont trouvé un effet bien réel, mais minuscule, passager et qui n'a presque rien à voir avec Mozart.",
+      "chiffre": {
+        "valeur": "8 à 9 points",
+        "legende": "Gain en « équivalent QI » annoncé en 1993 sur une seule tâche spatiale, pour une durée de 10 à 15 minutes"
+      },
+      "court": "En 1993, trois chercheurs de l'université de Californie à Irvine publient dans Nature une courte lettre : après dix minutes d'écoute de la Sonate pour deux pianos de Mozart, 36 étudiants réussissaient mieux une épreuve de raisonnement spatial qu'après un enregistrement de relaxation ou du silence. Converti en « équivalent QI », le gain atteignait 8 à 9 points, mais il s'évanouissait en 10 à 15 minutes. La presse a vite retenu une version simplifiée : Mozart rendrait intelligent, surtout les bébés, que personne n'avait testés. En 1998, l'État américain de Géorgie a même financé des CD de musique classique pour les jeunes mères. Les vérifications ont suivi. En 1999, une synthèse de Christopher Chabris a réduit l'effet à un ou deux points, et une réplication menée sur trois campus n'a rien trouvé. En 2010, une méta-analyse viennoise portant sur environ 40 études et plus de 3 000 participants a conclu que l'effet propre à Mozart est très faible. L'explication la plus solide est banale : une musique qu'on aime réveille et met de bonne humeur, et cet état aide un peu, et brièvement, à résoudre des problèmes.",
+      "detaille": [
+        "Tout commence par une lettre d'à peine une page, parue dans Nature en octobre 1993. Frances Rauscher, Gordon Shaw et Katherine Ky, de l'université de Californie à Irvine, font passer à 36 étudiants trois séances de dix minutes : l'écoute du premier mouvement de la Sonate pour deux pianos en ré majeur K. 448 de Mozart, un enregistrement de relaxation, ou le silence. Juste après, les volontaires répondent à des exercices tirés du test d'intelligence de Stanford-Binet, dont une épreuve où il faut deviner la forme d'une feuille pliée puis découpée.",
+        "Les scores sont meilleurs après Mozart. Les auteurs les convertissent en « équivalent QI » et annoncent 8 à 9 points d'avance. Ils précisent toutefois deux limites que l'on oubliera vite : l'effet ne concerne que le raisonnement spatial, et il ne dure pas plus de 10 à 15 minutes. Gordon Shaw, physicien de formation, y voyait l'indice que la musique et la manipulation mentale d'images partagent des circuits du cortex.",
+        "Le résultat sort des laboratoires à une vitesse folle. En quelques années, les articles de presse parlent de moins en moins d'étudiants et de plus en plus de nourrissons, alors qu'aucun bébé n'a participé à l'étude. L'expression « effet Mozart » est déposée par un auteur qui vend livres et disques, et des gammes de produits pour tout-petits apparaissent. En 1998, le gouverneur de Géorgie, Zell Miller, fait voter la distribution d'un disque de musique classique à chaque mère de nouveau-né.",
+        "Pendant ce temps, d'autres équipes tentent de reproduire l'expérience, souvent sans succès. En 1999, Nature publie deux textes sévères. Christopher Chabris, alors à Harvard, rassemble une vingtaine de comparaisons « Mozart contre silence » portant sur 714 participants : l'avantage moyen tient à environ 1,4 point de QI, un peu plus de 2 points pour les seules tâches spatiales, moins que la variation normale d'un même individu entre deux passages du test. Kenneth Steele et ses collègues répètent l'expérience sur trois campus nord-américains et ne trouvent aucune différence.",
+        "Frances Rauscher conteste. Selon elle, ces études utilisent les mauvaises épreuves et un pain qui ne lève pas ne prouve pas que la levure est inefficace. Le débat aurait pu s'éterniser si une autre piste n'avait pas émergé à Toronto. Glenn Schellenberg et ses collègues remarquent que, dans l'étude originale, Mozart était comparé à du silence ou à de la relaxation, deux situations plutôt soporifiques.",
+        "En 1999, ils montrent qu'écouter une nouvelle de Stephen King lue à voix haute produit le même bénéfice que Mozart chez ceux qui préfèrent l'histoire. En 2001, ils comparent la sonate de Mozart, vive et gaie, à l'Adagio d'Albinoni, lent et triste : seul Mozart améliore les scores, et l'avantage disparaît quand on tient compte de l'éveil et de l'humeur des participants. En 1996, testés lors d'une opération de la BBC, plus de 8 000 écoliers britanniques ont même mieux réussi une épreuve de pliage après des tubes du groupe Blur qu'après un quintette de Mozart.",
+        "En 2010, Jakob Pietschnig, Martin Voracek et Anton Formann, de l'université de Vienne, réunissent environ 40 études, publiées ou non, et plus de 3 000 participants. Mozart fait un peu mieux que le silence, mais n'importe quelle autre musique aussi, et dans les mêmes proportions. L'avantage propre à Mozart face à d'autres musiques est très faible. Les chercheurs relèvent aussi que les études publiées montrent des effets plus forts que les travaux restés dans les tiroirs, et que le laboratoire de Rauscher et ses proches trouvent des effets environ trois fois plus grands que les équipes indépendantes."
+      ],
+      "analyse": [
+        "## Une lettre, une page et un malentendu",
+        "La lettre de 1993 était prudente sur le fond. Elle décrivait une petite expérience : 36 étudiants, trois conditions d'écoute de dix minutes et quelques exercices de raisonnement spatial. Le gain annoncé, 8 à 9 points en « équivalent QI », ne mesurait pas l'intelligence générale. Il traduisait dans l'échelle familière du QI une différence observée sur un seul type de tâche, et cette différence s'effaçait en un quart d'heure. Mais l'unité choisie a fait le reste. Pour le grand public, « points de QI » signifie intelligence, et intelligence durable. Le texte de Nature ne parlait ni d'enfants ni d'effet permanent ; ses lecteurs, si. Ce glissement montre combien la manière de présenter un résultat peut compter autant que le résultat lui-même.",
+        "## Comment on vérifie un effet",
+        "En psychologie, un résultat isolé reste une hypothèse tant que d'autres équipes ne l'ont pas reproduit. Deux outils servent à cela. La réplication refait la même expérience, idéalement avec plus de participants. La méta-analyse rassemble toutes les études disponibles et calcule un effet moyen, en pondérant chacune selon sa taille. L'effet est souvent exprimé en « d », c'est-à-dire en fraction d'écart type : un d de 0,2 est considéré comme petit, 0,8 comme grand. Pour l'effet Mozart, la synthèse de Christopher Chabris en 1999 donnait un d moyen de 0,09 face au silence, soit environ 1,4 point de QI, et 0,14 pour les tâches spatiales, environ 2 points. Le résultat global n'était même pas statistiquement significatif. La même année, la réplication de Kenneth Steele sur trois sites, avec plus de deux cents étudiants, n'a trouvé aucune différence notable. Dans sa réponse publiée à côté, Frances Rauscher a défendu une position plus étroite : l'effet ne concernerait que les tâches « spatio-temporelles », où il faut transformer mentalement des images dans un ordre précis, et non le raisonnement abstrait que Christopher Chabris avait inclus dans son calcul. Elle reprochait aussi aux réplications de ne pas reprendre fidèlement le protocole d'origine. L'argument n'est pas absurde, mais il pose une question gênante : un effet qui n'apparaît qu'avec un protocole très particulier peut difficilement soutenir les promesses faites au grand public.",
+        "## La piste de l'éveil et de l'humeur",
+        "Si l'effet existe parfois, d'où vient-il ? Christopher Chabris proposait déjà une explication par l'« éveil » : une musique agréable rend plus alerte, et un esprit alerte réussit mieux une tâche exigeante. L'équipe de Glenn Schellenberg, à Toronto, a mis cette idée à l'épreuve. En 1999, avec Kristin Nantais, elle remplace la musique par une nouvelle de Stephen King lue à voix haute : les participants réussissent mieux après la condition qu'ils préfèrent, histoire ou sonate. En 2001, avec William Forde Thompson et Gabriela Husain, elle oppose la sonate de Mozart, rapide et en mode majeur, à l'Adagio d'Albinoni, lent et en mineur. Seul Mozart améliore les scores, et les questionnaires montrent que ses auditeurs se sentent plus éveillés et plus joyeux. Une fois ces différences d'humeur et d'éveil prises en compte dans les calculs, l'avantage disparaît. Le compositeur n'y est donc pour rien : c'est l'état dans lequel la musique met l'auditeur qui compte.",
+        "## Le jour où Blur a battu Mozart",
+        "L'expérience la plus spectaculaire est aussi la plus vaste. En mars 1996, avec la BBC, Susan Hallam fait écouter à plus de 8 000 écoliers britanniques de 10 et 11 ans, via trois stations de radio, soit un quintette de Mozart, soit des chansons pop alors en tête des ventes, dont un titre du groupe Blur, soit une discussion sur l'expérience. Publiée en 2005 avec Glenn Schellenberg, l'analyse montre que, sur l'épreuve de pliage de papier, les enfants qui ont écouté la pop font un peu mieux que les autres, tandis que Mozart ne se distingue pas de la discussion. Les auteurs ont malicieusement baptisé cela « l'effet Blur ». L'écart reste minuscule, mais le message est clair : pour des préadolescents de 1996, la musique qui stimule n'était pas celle du XVIIIe siècle.",
+        "## La synthèse de 2010 et ses enseignements",
+        "La méta-analyse de Jakob Pietschnig et de ses collègues viennois, publiée dans la revue Intelligence, a fermé la boucle. Elle porte sur environ 40 études et plus de 3 000 participants, en incluant des mémoires universitaires non publiés pour limiter le biais de publication, c'est-à-dire la tendance des revues à accepter surtout les résultats positifs. Face au silence, Mozart produit un effet modeste, d d'environ 0,37, mais une autre musique fait à peu près aussi bien. Face à d'autres musiques, l'avantage propre à Mozart tombe à 0,15. Les auteurs constatent en outre que les études publiées affichent des effets plus forts que les travaux non publiés, et que les études issues du laboratoire de Frances Rauscher et de ses proches trouvent des effets environ trois fois plus grands que les autres. Ces deux signaux sont classiques lorsqu'un effet est surestimé par la manière dont la recherche est menée et diffusée. Leur conclusion : il n'existe pas d'amélioration spécifique et fiable des capacités spatiales due à l'écoute de Mozart.",
+        "## Ce qu'il faut retenir",
+        "L'effet Mozart n'est pas un canular : de petites améliorations passagères ont bel et bien été mesurées. Mais elles n'ont rien de magique ni de propre à Mozart, ne touchent pas l'intelligence générale et ne durent que quelques minutes. Elles s'expliquent par un mécanisme bien connu : un stimulus qu'on apprécie rend plus éveillé et de meilleure humeur, ce qui aide un peu à réfléchir. Aucune étude n'a montré qu'écouter du classique rendrait un bébé plus intelligent. Cette histoire n'enlève rien au plaisir d'écouter de la musique, qui se suffit à lui-même. Elle illustre surtout le chemin d'un résultat scientifique : une expérience fragile, un raccourci médiatique, puis des années de réplications et de synthèses pour revenir à une réalité plus modeste."
+      ],
+      "sources": [
+        {
+          "titre": "Music and spatial task performance",
+          "media": "Rauscher, Shaw & Ky, 1993, Nature",
+          "url": "https://doi.org/10.1038/365611a0"
+        },
+        {
+          "titre": "Prelude or requiem for the 'Mozart effect'?",
+          "media": "Chabris, 1999, Nature",
+          "url": "https://doi.org/10.1038/23608"
+        },
+        {
+          "titre": "Arousal, mood, and the Mozart effect",
+          "media": "Thompson, Schellenberg & Husain, 2001, Psychological Science",
+          "url": "https://doi.org/10.1111/1467-9280.00345"
+        },
+        {
+          "titre": "Mozart effect – Shmozart effect: A meta-analysis",
+          "media": "Pietschnig, Voracek & Formann, 2010, Intelligence",
+          "url": "https://doi.org/10.1016/j.intell.2010.03.001"
+        }
+      ]
     }
   ]
 }
