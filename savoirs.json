@@ -2157,6 +2157,66 @@
           "url": "https://doi.org/10.1111/j.1467-7687.2006.00495.x"
         }
       ]
+    },
+    {
+      "n": 38,
+      "date": "2026-12-22",
+      "domaine": "Éducation",
+      "titre": "Pourquoi on comprend un peu mieux un texte imprimé que le même texte sur écran",
+      "chapo": "Des dizaines d'études le confirment : à contenu identique, la lecture sur papier garde un léger avantage pour comprendre un texte informatif. Et l'habitude des écrans ne le fait pas disparaître.",
+      "chiffre": {
+        "valeur": "171 055",
+        "legende": "lecteurs réunis par la méta-analyse de 2018 comparant compréhension sur papier et sur écran"
+      },
+      "court": "Lire sur un écran ou sur une feuille, est-ce la même chose pour le cerveau ? Pas tout à fait, d'après la recherche. En 2018, une équipe de l'université de Valence, en Espagne, associée à la chercheuse israélienne Rakefet Ackerman, a rassemblé 54 études menées entre 2000 et 2017 auprès de plus de 170 000 lecteurs. Verdict : à texte identique, on comprend un peu mieux sur papier. L'écart est modeste, mais il se retrouve dans des expériences très différentes. Une seconde méta-analyse, conduite en 2019 par Virginia Clinton aux États-Unis sur 33 études, aboutit à la même conclusion. Deux détails surprennent. D'abord, l'avantage du papier concerne surtout les textes documentaires, lus sous la pression du temps : pour un roman, aucune différence nette n'apparaît. Ensuite, l'écart ne se réduit pas avec les années, contrairement à ce que promettait l'idée de « natifs du numérique » : il a même légèrement grandi. La piste privilégiée tient moins aux yeux qu'à la façon de lire : devant un écran, on survole davantage et on se croit plus compétent qu'on ne l'est.",
+      "detaille": [
+        "Depuis l'arrivée des liseuses et des tablettes à l'école, une question revient chez les enseignants comme chez les parents : comprend-on aussi bien un texte affiché sur un écran que le même texte imprimé ? Plutôt que de se fier à une étude isolée, les chercheurs ont procédé par méta-analyse, c'est-à-dire en regroupant statistiquement toutes les expériences comparables pour en tirer une tendance moyenne.",
+        "La plus vaste a été publiée en 2018 dans la revue Educational Research Review par Pablo Delgado, Cristina Vargas et Ladislao Salmerón, de l'université de Valence, avec Rakefet Ackerman, du Technion en Israël. Ils ont retenu 54 études parues entre 2000 et 2017, soit 76 comparaisons et 171 055 participants, des écoliers aux adultes. Seule condition : que le texte lu sur écran et sur papier soit le même, et que la compréhension soit mesurée par un test.",
+        "Le résultat penche nettement du côté du papier. Que l'on compare deux groupes différents ou les mêmes personnes lisant tour à tour sur les deux supports, l'effet mesuré est d'environ 0,2 écart-type. Concrètement, si l'on tire au hasard un lecteur papier et un lecteur écran ayant lu le même texte, le premier a environ 56 % de chances d'obtenir le meilleur score. C'est un petit écart, mais il ressort de façon cohérente d'expériences menées dans de nombreux pays.",
+        "Les chercheurs ont surtout identifié les situations où cet écart apparaît. Il est plus marqué quand le temps de lecture est imposé que lorsque chacun lit à son rythme. Il concerne les textes informatifs, comme un manuel ou un article, mais pas les récits : pour les textes purement narratifs, l'effet est nul. L'âge des lecteurs, lui, ne change pas grand-chose.",
+        "Une seconde équipe, indépendante, est arrivée aux mêmes conclusions. En 2019, Virginia Clinton, de l'université du Dakota du Nord, a analysé 33 études regroupant 2 799 participants dans le Journal of Research in Reading. Elle trouve un léger avantage du papier, limité aux textes explicatifs, sans différence de vitesse de lecture. Elle ajoute un point important : après une lecture sur papier, les lecteurs estiment plus justement leur propre niveau de compréhension.",
+        "Ce dernier constat rejoint une expérience fondatrice menée en 2011 par Rakefet Ackerman et Morris Goldsmith. Des étudiants israéliens lisaient des textes documentaires d'environ mille mots, puis prédisaient leur note avant un questionnaire. Avec un temps fixe, les scores étaient identiques sur les deux supports, mais les lecteurs sur écran surestimaient davantage leur réussite. Quand chacun gérait librement son temps, ceux qui lisaient sur ordinateur obtenaient de moins bons résultats, comme s'ils s'arrêtaient trop tôt.",
+        "Les liseuses et les tablettes changent-elles la donne ? En 2024, l'équipe de Valence a publié une nouvelle méta-analyse consacrée aux seuls appareils tenus en main, à partir de 49 études. L'écart avec le papier y est à peu près moitié moindre que dans les synthèses précédentes, surtout fondées sur des ordinateurs, mais il ne disparaît pas. Faire défiler le texte ou tourner des pages virtuelles ne fait pas de différence, et l'écart semble plus net chez les étudiants que chez les écoliers, pour lesquels les données restent peu nombreuses.",
+        "Le résultat le plus inattendu concerne l'évolution dans le temps. On aurait pu penser que des générations habituées aux écrans finiraient par effacer l'écart. Or, dans la méta-analyse de 2018, l'avantage du papier tend au contraire à augmenter légèrement d'une année de publication à l'autre. Les auteurs invitent donc à ne pas compter sur la seule habitude pour combler la différence, tout en rappelant que l'année d'une étude reste un indicateur grossier des générations."
+      ],
+      "analyse": [
+        "## Une question ancienne, une méthode solide",
+        "Comparer l'écran et le papier n'a rien d'une lubie récente : la question se pose depuis que les ordinateurs sont entrés dans les bureaux, puis dans les classes. Mais les écrans d'aujourd'hui sont nets, lumineux et confortables, si bien que l'argument d'un simple défaut d'affichage ne tient plus guère. La question a donc changé de nature : avec du bon matériel, reste-t-il une différence, et si oui, d'où vient-elle ? Pour y répondre, une seule expérience ne suffit pas. Chacune a ses particularités : un type de texte, un âge, un appareil, une durée, un pays. La méta-analyse permet de dépasser ces cas particuliers en mettant en commun des dizaines de résultats, en pondérant chacun selon sa taille, puis en cherchant les facteurs qui font varier l'effet d'une étude à l'autre. C'est la démarche qu'ont suivie, séparément, plusieurs équipes en Europe et aux États-Unis.",
+        "## Ce que disent les grandes synthèses",
+        "La méta-analyse de Delgado, Vargas, Ackerman et Salmerón, publiée en 2018, reste la référence. Sur 54 études et plus de 171 000 participants, elle observe un avantage du papier d'environ 0,2 écart-type, aussi bien quand on compare deux groupes que lorsqu'un même lecteur passe d'un support à l'autre. Cet effet dépend du contexte. Sous contrainte de temps, il grimpe à environ 0,26 ; en lecture libre, il tombe à 0,09 environ. Il est présent pour les textes informatifs et les textes mêlant récit et information, mais absent pour les récits purs. La synthèse de Virginia Clinton, en 2019, confirme le tableau avec un effet de 0,25 sur 33 études, limité aux textes explicatifs, et retrouve des résultats semblables chez les enfants et les adultes. Deux équipes, deux sélections d'études, une même conclusion : c'est ce croisement qui rend le résultat crédible.",
+        "## Survoler ou approfondir",
+        "Pourquoi l'écran ferait-il moins bien ? Les chercheurs écartent d'abord une explication purement visuelle : si les yeux étaient en cause, les récits devraient eux aussi pâtir de l'écran, ce qui n'est pas le cas. La piste la plus discutée est appelée « hypothèse de superficialité ». À force d'utiliser les écrans pour des tâches rapides, comme parcourir des messages, des réseaux sociaux ou des pages web, nous aurions pris l'habitude d'y lire en diagonale. Face à un texte exigeant, ce mode de lecture survolant se déclencherait presque par réflexe. L'idée est cohérente avec le fait que l'écart s'accentue quand le temps presse et quand le texte demande de retenir des informations précises. Les auteurs de 2018 reconnaissent toutefois qu'ils n'ont pas mesuré directement la profondeur du traitement : il s'agit d'une interprétation plausible, pas d'un mécanisme démontré.",
+        "## L'excès de confiance, une clé métacognitive",
+        "Les travaux de Rakefet Ackerman éclairent un second mécanisme, lié à la métacognition, c'est-à-dire notre capacité à juger ce que nous savons. Dans son expérience de 2011 avec Morris Goldsmith, 70 étudiants lisaient d'abord six textes avec sept minutes chacun : les notes étaient identiques sur papier et sur écran, autour de 61 % de bonnes réponses, mais ceux qui lisaient sur ordinateur surestimaient deux fois plus leur réussite. Dans une seconde expérience, 74 étudiants géraient eux-mêmes leur temps. Cette fois, les lecteurs sur écran plafonnaient à 63 % contre 72 % pour le papier, et restaient trop confiants. L'explication proposée : se croyant prêts trop tôt, ils arrêtaient d'étudier avant d'avoir vraiment compris. Clinton retrouve cette tendance dans sa méta-analyse, avec un jugement de soi plus juste après une lecture sur papier. D'autres études de la même équipe, citées dans la synthèse de 2018, suggèrent qu'une consigne simple, comme noter des mots-clés, peut réduire l'écart.",
+        "## Tablettes, défilement et natifs du numérique",
+        "On objecte souvent que les études comparent le papier à des ordinateurs, et que les tablettes ou liseuses seraient plus proches du livre. En 2024, l'équipe de Valence a testé cette idée dans le Journal of Educational Psychology, en réunissant 49 études portant uniquement sur des appareils tenus en main. L'avantage du papier y est plus faible, environ 0,1 écart-type, mais il persiste. Fait notable, faire défiler le texte ou tourner des pages virtuelles ne change rien, pas plus que la longueur du texte. Quant aux « natifs du numérique », l'argument se heurte aux données : dans la synthèse de 2018, l'avantage du papier progresse légèrement au fil des années de publication, d'environ 0,01 par an. Les auteurs restent prudents, car la date d'une étude ne reflète qu'imparfaitement la génération des participants.",
+        "## Les limites du constat",
+        "Plusieurs nuances s'imposent. L'effet est petit : lire sur écran ne rend pas incapable de comprendre, et beaucoup de lecteurs s'en sortent aussi bien sur les deux supports. Les études portent surtout sur des textes courts lus en laboratoire, avec des questionnaires immédiats, ce qui ne reflète pas toutes les lectures de la vie réelle. Elles mesurent rarement l'effet de fonctions propres au numérique, comme la recherche dans le texte ou les définitions intégrées, qui peuvent aider. Enfin, la plupart des expériences primaires ont de petits échantillons, et les plus grosses bases de données proviennent d'évaluations scolaires où le support n'est pas toujours tiré au sort. Ces limites n'annulent pas le résultat, mais elles invitent à ne pas le transformer en condamnation générale des écrans.",
+        "## Ce qu'il faut retenir",
+        "À texte identique, on comprend un peu mieux un document informatif sur papier que sur écran : deux méta-analyses indépendantes, qui totalisent des dizaines d'études, convergent sur un écart modeste mais régulier. Il n'apparaît pas pour les romans, grandit quand le temps est compté et ne disparaît pas avec l'habitude des écrans. L'explication la plus solide tient à notre manière de lire, plus rapide et plus confiante devant un écran, plutôt qu'à la qualité de l'affichage."
+      ],
+      "sources": [
+        {
+          "titre": "Don't throw away your printed books: A meta-analysis on the effects of reading media on reading comprehension",
+          "media": "Delgado P., Vargas C., Ackerman R. et Salmerón L., 2018, Educational Research Review",
+          "url": "https://doi.org/10.1016/j.edurev.2018.09.003"
+        },
+        {
+          "titre": "Reading from paper compared to screens: A systematic review and meta-analysis",
+          "media": "Clinton V., 2019, Journal of Research in Reading",
+          "url": "https://doi.org/10.1111/1467-9817.12269"
+        },
+        {
+          "titre": "Metacognitive regulation of text learning: On screen versus on paper",
+          "media": "Ackerman R. et Goldsmith M., 2011, Journal of Experimental Psychology: Applied",
+          "url": "https://doi.org/10.1037/a0022086"
+        },
+        {
+          "titre": "Reading Comprehension on Handheld Devices Versus on Paper: A Narrative Review and Meta-Analysis of the Medium Effect and Its Moderators",
+          "media": "Salmerón L., Altamura L., Delgado P., Karagiorgi A. et Vargas C., 2024, Journal of Educational Psychology",
+          "url": "https://doi.org/10.1037/edu0000830"
+        }
+      ]
     }
   ]
 }
