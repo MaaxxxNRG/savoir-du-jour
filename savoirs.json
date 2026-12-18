@@ -2274,6 +2274,63 @@
           "url": "https://doi.org/10.1177/20416695231218520"
         }
       ]
+    },
+    {
+      "n": 40,
+      "date": "2026-12-24",
+      "domaine": "Physique",
+      "titre": "Si la glace glisse, ce n'est pas parce que le poids du patineur la fait fondre",
+      "chapo": "L'explication par la pression s'enseigne depuis plus d'un siècle. Les mesures la contredisent, et les physiciens débattent encore de ce qui la remplace.",
+      "chiffre": {
+        "valeur": "−7 °C",
+        "legende": "Température à laquelle une bille d'acier glisse le mieux sur la glace, selon les mesures de Weber et ses collègues (2018)"
+      },
+      "court": "On entend souvent que la lame d'un patin, en appuyant très fort, fait fondre la glace sous elle. L'idée remonte au XIXe siècle, mais le compte n'y est pas : la pression d'un patineur n'abaisse le point de fusion que de quelques degrés, alors qu'on patine encore à −30 °C. Que se passe-t-il donc ? Les molécules d'eau situées à la surface de la glace sont mal attachées à leurs voisines et bougent facilement, même sous zéro. En 2018, une équipe d'Amsterdam et de Mayence a fait glisser une bille d'acier sur de la glace : le frottement est énorme à −100 °C, puis s'effondre jusqu'à un minimum vers −7 °C. En 2025, des simulations menées en Sarre ont montré que le glissement peut désordonner la surface sans la réchauffer jusqu'à la fonte. Et en novembre 2026, une autre équipe a rappelé que la chaleur du frottement reste indispensable pour rendre ce film vraiment fluide. La glace glisse donc grâce à une mince couche désordonnée, mais la part de chaque mécanisme se discute encore.",
+      "detaille": [
+        "Pourquoi la glace glisse-t-elle, alors que la plupart des solides accrochent ? Depuis longtemps, on soupçonne une fine couche d'eau, ou de quelque chose qui lui ressemble, de servir de lubrifiant. Toute la difficulté est de savoir d'où elle vient. Trois réponses s'affrontent depuis plus d'un siècle : la pression, la chaleur du frottement, ou un état naturellement désordonné de la surface.",
+        "La première est la plus célèbre. L'eau a une propriété rare : elle occupe moins de place liquide que gelée. Appuyer sur de la glace favorise donc sa fonte. En 1886, l'ingénieur John Joly applique l'idée au patin, dont la lame touche la glace sur une surface minuscule. Il calcule une pression de 466 atmosphères, ce qui fait descendre le point de fusion à environ −3,5 °C. C'est trop peu : comme le rappelle le chimiste Robert Rosenberg dans une synthèse de 2005, les hockeyeurs préfèrent une glace à −9 °C, et l'explorateur Robert Scott racontait avoir skié sans peine à −30 °C.",
+        "Deuxième piste, la chaleur. En 1939, Frank Bowden et T. P. Hughes mènent des expériences dans une grotte de glace du Jungfraujoch, en Suisse. Ils constatent que des skis en métal frottent davantage que des skis en bois. Or le métal évacue vite la chaleur, tandis que le bois la garde au contact. Ils en déduisent que c'est l'échauffement dû au frottement qui lubrifie la glissade.",
+        "Troisième piste, la plus ancienne. Dès 1850, Michael Faraday remarque que deux glaçons mis en contact se soudent. Il suppose qu'une pellicule liquide recouvre la glace en permanence, même sous zéro. Des mesures modernes lui ont largement donné raison : près du point de fusion, les molécules de surface, privées de voisines d'un côté, perdent leur bel ordre cristallin. Les physiciens parlent de « préfusion ».",
+        "En 2018, Bart Weber, Daniel Bonn et leurs collègues ont relié cette agitation au frottement. Ils ont fait glisser une petite bille d'acier sur de la glace, de −100 à 0 °C. À −100 °C, la glace n'a rien de glissant : le coefficient de frottement, qui mesure la résistance au glissement, avoisine 0,5. Il chute ensuite jusqu'à 0,01 environ vers −7 °C, puis remonte, car la glace trop molle se laisse labourer par la bille. Des simulations ont montré que la mobilité des molécules de surface varie avec la température comme le frottement, au même rythme.",
+        "En 2025, trois chercheurs de l'université de la Sarre ont ajouté un élément surprenant. Dans leurs simulations, deux blocs de glace qui glissent l'un sur l'autre se collent par endroits, et le mouvement arrache les molécules à leur réseau. Une couche désordonnée apparaît et s'épaissit avec la distance parcourue, même à 10 degrés au-dessus du zéro absolu. Ce n'est pas une fonte au sens habituel, plutôt une usure de l'ordre cristallin. Par froid extrême, cette couche serait toutefois plus visqueuse que du miel, donc inutilisable pour skier.",
+        "Le dernier épisode date de novembre 2026. Sigbjørn Løland Bore, de l'université d'Oslo, et deux collègues ont simulé du verre glissant sur de la glace. À l'échelle des atomes, le film se forme bien sans échauffement, mais le frottement calculé reste trop fort. Quand ils ajoutent la chaleur dégagée à plus grande échelle, le film devient environ dix fois plus épais et cent fois moins visqueux, et le résultat rejoint les expériences. Bowden et Hughes n'avaient donc pas tort de miser sur la chaleur. Le débat n'est pas clos, mais l'explication par la seule pression, elle, ne tient plus."
+      ],
+      "analyse": [
+        "## Une explication trop belle",
+        "La fonte sous pression a tout pour plaire : elle est simple, élégante et repose sur une loi exacte. La glace est moins dense que l'eau liquide, c'est pourquoi elle flotte. Si on la comprime, on favorise donc la forme qui prend le moins de place, le liquide. James Thomson a calculé cet effet en 1850, et son frère William, le futur lord Kelvin, l'a vérifié par l'expérience. John Joly en a tiré en 1886 une théorie du patinage. Son propre calcul en montre pourtant la limite : 466 atmosphères sous la lame ne font gagner qu'environ 3,5 degrés. Au-dessous, il faut chercher autre chose. Et que dire d'une semelle plate, qui appuie beaucoup moins fort qu'une lame et dérape pourtant très bien ? Dans sa synthèse parue dans Physics Today en 2005, Robert Rosenberg note qu'avant les travaux de 1939, personne n'avait cherché à savoir si la pression d'un skieur suffisait à faire fondre la glace par grand froid.",
+        "## Une surface qui n'est jamais tout à fait solide",
+        "Au cœur d'un cristal de glace, chaque molécule d'eau est tenue par quatre voisines, grâce à des liaisons dites hydrogène. En surface, il en manque forcément. Les molécules y vibrent davantage et forment, à l'approche de 0 °C, une pellicule intermédiaire entre le solide et le liquide. Faraday en avait eu l'intuition en 1850, sans pouvoir la voir. Il a fallu attendre les rayons X, la résonance magnétique et les microscopes à force atomique pour l'étudier. Les épaisseurs mesurées varient beaucoup selon la méthode et la pureté de l'eau. Avec une pointe de microscope, une équipe a trouvé en 1998 au plus 12 nanomètres à −24 °C et environ 70 nanomètres à −0,7 °C, quand d'autres techniques donnent des valeurs différentes. Un cheveu est environ mille fois plus épais.",
+        "## Ce que mesure une bille d'acier",
+        "Restait à savoir si cette agitation explique le glissement. L'étude publiée en 2018 dans The Journal of Physical Chemistry Letters par l'équipe d'Amsterdam et de Mayence repose sur un montage simple : une bille d'acier de 2,4 millimètres de rayon, posée sur la glace et entraînée par un appareil qui enregistre les forces. Entre −100 et −10 °C, le frottement est divisé par plus de dix. Cette chute suit une courbe bien connue des chimistes, celle des phénomènes qui doivent franchir une barrière d'énergie. La barrière vaut ici environ 11,5 kilojoules par mole, à peu près la moitié de l'énergie d'une liaison hydrogène. Or les simulations donnent une valeur proche pour le déplacement des molécules de surface. Les auteurs les décrivent comme des molécules retenues par deux liaisons seulement, qui changent sans cesse de partenaire et roulent pour ainsi dire sur la glace. Au-dessus de −7 °C, la glace ramollit, la bille creuse un sillon et le frottement remonte. Le meilleur compromis se trouve donc près de la température visée sur les anneaux de patinage de vitesse.",
+        "## Fondre sans chauffer ?",
+        "L'équipe de la Sarre, dans Physical Review Letters en 2025, a déplacé la question. Achraf Atila, Sergey Sukhomlinov et Martin Müser ont simulé le contact molécule par molécule. Le glissement lui-même détruit l'ordre du cristal, et l'épaisseur abîmée croît comme la racine carrée de la distance parcourue : pour la doubler, il faut glisser quatre fois plus loin. Le phénomène est même plus rapide à 10 kelvins (−263 °C) qu'à −10 °C, ce qui exclut la chaleur comme cause principale de ce désordre. Le communiqué de leur université en a conclu que pression et frottement ne jouent pas de rôle notable dans la formation du film. L'article est plus nuancé. Il précise que, pour obtenir un frottement très faible, il faut que l'eau puisse glisser contre une surface qui la repousse, comme un ski farté, ou qu'il y ait un supplément d'eau, par exemple à très grande vitesse. Les auteurs reconnaissent aussi que leurs calculs portent sur des nanomètres et des nanosecondes, et qu'ils attendent une vérification expérimentale.",
+        "## Le retour de la chaleur",
+        "L'article de Sigbjørn Løland Bore, Bo Persson et Henrik Andersen Sveinsson, paru dans la même revue en novembre 2026, tente de réconcilier ces résultats. Leur simulation du verre sur la glace s'appuie sur des forces entre atomes apprises par une intelligence artificielle à partir de calculs quantiques. Seule, elle prédit un frottement trop élevé et qui augmente avec la vitesse, à l'inverse des expériences. En y ajoutant l'échauffement d'un contact d'un millimètre, tout rentre dans l'ordre : vers 0,1 mètre par seconde, la zone de contact approche du point de fusion et le film se fluidifie. Une nuance importante : l'étude de 2018 concluait au contraire que la chaleur comptait peu, car le frottement mesuré dépendait à peine de la vitesse dans le régime glissant. Les matériaux et les vitesses n'étaient pas les mêmes. Autre complication, une expérience française publiée en 2019 dans Physical Review X a trouvé sous une bille de verre un film de 100 à 500 nanomètres, jusqu'à cent fois plus visqueux que l'eau, sans doute mêlé de débris de glace. Le lubrifiant réel ressemble peut-être davantage à un granité qu'à une flaque.",
+        "## Ce qu'il faut retenir",
+        "La glace ne glisse pas parce que notre poids la fait fondre : la pression ne fait gagner que quelques degrés. Sa surface est naturellement désordonnée et mobile, le glissement accentue ce désordre, et la chaleur du frottement rend le film plus épais et plus fluide. Les spécialistes s'accordent assez bien sur l'existence de cette couche, beaucoup moins sur le poids de chaque mécanisme, qui dépend de la température, de la vitesse et du matériau. Par très grand froid, la glace cesse d'ailleurs d'être glissante. Une question posée par Faraday en 1850 occupe donc encore les physiciens, avec des enjeux bien concrets pour les skis, les pneus et les routes d'hiver."
+      ],
+      "sources": [
+        {
+          "titre": "Molecular Insight into the Slipperiness of Ice",
+          "media": "Weber et al., 2018, The Journal of Physical Chemistry Letters",
+          "url": "https://doi.org/10.1021/acs.jpclett.8b01188"
+        },
+        {
+          "titre": "Cold Self-Lubrication of Sliding Ice",
+          "media": "Atila et al., 2025, Physical Review Letters",
+          "url": "https://doi.org/10.1103/1plj-7p4z"
+        },
+        {
+          "titre": "Why Ice Is So Slippery",
+          "media": "Bore et al., 2026, Physical Review Letters",
+          "url": "https://doi.org/10.1103/9wv5-ypdm"
+        },
+        {
+          "titre": "Why is ice slippery?",
+          "media": "Rosenberg, 2005, Physics Today",
+          "url": "https://physicstoday.aip.org/features/why-is-ice-slippery"
+        }
+      ]
     }
   ]
 }
