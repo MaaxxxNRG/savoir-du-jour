@@ -2331,6 +2331,63 @@
           "url": "https://physicstoday.aip.org/features/why-is-ice-slippery"
         }
       ]
+    },
+    {
+      "n": 41,
+      "date": "2026-12-25",
+      "domaine": "Économie",
+      "titre": "Les cadeaux de Noël détruisent-ils de la valeur ? Trente ans de querelle entre économistes",
+      "chapo": "Un pull payé 50 euros, mais qui n'en vaut que 40 aux yeux de celui qui le reçoit : où sont passés les 10 euros ? En 1993, un économiste a pris la question au sérieux, et ses collègues se disputent encore sur la réponse.",
+      "chiffre": {
+        "valeur": "10 à 33 %",
+        "legende": "la part de la valeur des cadeaux de Noël perdue selon l'étude de Joel Waldfogel publiée en 1993, une estimation contestée depuis"
+      },
+      "court": "En 1993, l'économiste Joel Waldfogel publie un article au titre malicieux : « La perte sèche de Noël ». Il a demandé à des étudiants de l'université Yale combien avaient coûté, selon eux, les cadeaux reçus, puis combien ces objets valaient à leurs yeux, sans compter leur valeur sentimentale. Verdict : entre 10 % et un tiers de la valeur s'évapore. La raison est simple : celui qui offre connaît moins bien nos goûts que nous. Les cadeaux des amis tombaient presque toujours juste, ceux des grands-parents et des oncles et tantes perdaient plus d'un tiers de leur prix. Mais l'affaire ne s'arrête pas là. En 1996 et en 1998, d'autres chercheurs, avec d'autres méthodes, ont trouvé l'inverse : des cadeaux estimés au-dessus de leur prix. En 2000, une étude a montré que la simple formulation de la question changeait les réponses. Une enquête publiée en 2009 retrouve une perte, plus modeste, de 8 à 10 % environ. Et tous ces calculs laissent volontairement de côté l'essentiel : le plaisir d'offrir et la valeur affective du geste.",
+      "detaille": [
+        "Quand nous achetons un objet pour nous-mêmes, nous le choisissons en principe parce qu'il vaut au moins son prix à nos yeux. Un cadeau échappe à cette règle, puisque la personne qui paie n'est pas celle qui en profite. Si votre tante dépense 50 euros pour un pull que vous n'auriez jamais acheté plus de 40 euros, 10 euros de satisfaction ont disparu sans profiter à personne. Les économistes parlent de « perte sèche », une expression qu'ils emploient d'ordinaire pour les impôts ou les monopoles.",
+        "Joel Waldfogel, alors à l'université Yale, a voulu mesurer cette perte. Son article est paru en décembre 1993 dans l'American Economic Review, l'une des revues les plus réputées de la discipline. En janvier 1993, 86 étudiants en économie ont d'abord estimé le total de leurs cadeaux : environ 438 dollars dépensés par leurs proches, pour des objets qu'ils auraient été prêts à payer 313 dollars. En mars, 58 étudiants ont décrit 278 cadeaux un par un, en indiquant la somme d'argent qui les aurait laissés indifférents entre le billet et l'objet.",
+        "Cette seconde méthode, plus généreuse, donne une perte de 9 % à 13 % selon le calcul. La première monte jusqu'à un tiers. Dans les deux cas, les étudiants devaient ignorer la valeur sentimentale. L'étude montre aussi que la perte dépend de qui offre. Les cadeaux des amis conservaient près de 99 % de leur prix, ceux des amoureux 92 %, ceux des parents environ 87 %. Ceux des oncles, des tantes et des grands-parents tombaient autour de 63 %. Détail savoureux : les grands-parents étaient aussi ceux qui donnaient le plus souvent de l'argent, dans quatre cas sur dix environ, comme s'ils se savaient mal renseignés.",
+        "La réplique est venue vite. En 1996, Sara Solnick et David Hemenway ont interrogé un public plus large que les seuls étudiants, notamment dans des gares et des aéroports. Plus de la moitié des personnes estimaient leurs cadeaux au-dessus du prix payé : la valeur médiane atteignait 111 % du coût. En 1998, John List et Jason Shogren sont allés plus loin en demandant à 36 étudiants de Floride d'apporter leurs vrais cadeaux au laboratoire, où une partie était réellement rachetée aux enchères. Là encore, les cadeaux valaient plus que leur prix, de 21 % à 35 % selon le calcul.",
+        "Qui croire ? En 2000, Bradley Ruffle et Orit Tykocinski ont montré que les mots comptaient beaucoup. Demander quelle somme rendrait une personne « aussi heureuse » que le cadeau donne des montants nettement plus élevés que demander quelle somme la laisserait « indifférente ». Une partie de la querelle venait donc du questionnaire.",
+        "En janvier 2008, Kristine Principe et Joseph Eisenhauer ont repris l'enquête auprès de 105 étudiants de l'État de New York, pour 476 cadeaux. Cette fois, les participants devaient aussi vérifier le prix réel, en interrogeant le donateur ou les magasins. Leurs estimations étaient étonnamment justes, à environ 1 % près pour les objets. La perte moyenne se situait entre 8 % et 10 %. Les cartes-cadeaux, pourtant réputées sans risque, perdaient environ 14 %.",
+        "Ces travaux ont une limite commune : ils portent sur le destinataire et laissent de côté le plaisir de celui qui offre. Ils reposent aussi en grande partie sur des étudiants, peu représentatifs de la population. Interrogés en 2013 par l'université de Chicago, une courte majorité d'économistes réputés refusaient d'ailleurs de juger les cadeaux inefficaces par rapport à l'argent."
+      ],
+      "analyse": [
+        "## Une question moins absurde qu'il n'y paraît",
+        "L'idée de départ tient en un raisonnement que l'on enseigne en première année d'économie. Avec 50 euros en poche, chacun peut acheter ce qui lui plaît le plus. Avec un objet à 50 euros choisi par un autre, on obtient au mieux la même satisfaction, si le donateur a visé juste, et le plus souvent un peu moins. L'argent liquide devrait donc toujours faire au moins aussi bien qu'un cadeau. La différence, quand elle existe, ne profite à personne : le vendeur a touché son prix, le donateur a payé, mais le destinataire n'en retire pas l'équivalent. C'est ce que les économistes nomment une perte sèche. Le raisonnement suppose toutefois que le destinataire connaît bien les objets disponibles et ses propres goûts, et que le geste lui-même ne compte pas. Toute la controverse se joue sur ces deux hypothèses.",
+        "## L'enquête de Yale",
+        "Pour chiffrer la perte, Joel Waldfogel a utilisé deux questionnaires, parce qu'il existe deux façons de demander ce que vaut un objet. Dans le premier, rempli par 86 étudiants, il s'agissait de dire combien on aurait été prêt à payer pour ses cadeaux. Cette formule tend à sous-estimer la valeur : les cadeaux ne valaient alors que 71,5 % de leur prix, 66 % en moyenne par étudiant. Dans le second, rempli par 58 étudiants, il fallait indiquer la somme à recevoir pour être aussi bien servi que par le cadeau. Cette formule tend au contraire à gonfler la valeur, qui atteignait 91 % du prix, 87 % en moyenne. La vérité se trouverait entre les deux, d'où la fourchette de 10 % à un tiers. En l'appliquant aux quelque 40 milliards de dollars dépensés pour les fêtes aux États-Unis, l'auteur évaluait le gaspillage annuel entre 4 et 13 milliards. Il reconnaissait lui-même les limites de son échantillon : des étudiants d'une université d'élite, souvent issus de familles aisées.",
+        "## Quand d'autres chercheurs trouvent l'inverse",
+        "Trois ans plus tard, la même revue publiait une réponse. Sara Solnick et David Hemenway avaient interrogé des étudiants, des employés et des passants, en demandant quelle somme les rendrait aussi heureux que le cadeau. Résultat : une valeur médiane de 111 % du prix, et une moyenne de 214 %, tirée vers le haut par quelques réponses très élevées. Leur explication est plausible : un bon donateur nous fait découvrir des choses que nous ne connaissions pas ou que nous n'osions pas nous offrir. En 1998, John List et Jason Shogren ont remplacé les questions hypothétiques par une vraie enchère, avec 36 étudiants qui pouvaient repartir avec de l'argent contre leurs cadeaux. La valeur moyenne allait de 121 % à 135 % du prix estimé. Mais cette méthode a son propre biais possible : on tient davantage à un objet dès qu'on le possède, un phénomène appelé effet de dotation. Le petit nombre de participants invite aussi à la prudence.",
+        "## Le poids des mots, puis des vrais prix",
+        "En 2000, Bradley Ruffle et Orit Tykocinski ont testé directement les formulations. Parler de bonheur plutôt que d'indifférence suffit à augmenter nettement les valeurs déclarées. En 2009, Kristine Principe et Joseph Eisenhauer ont relevé une autre piste : limiter chaque personne à trois cadeaux, comme en 1996, la pousse peut-être à citer ses préférés. Leur propre enquête, menée en janvier 2008, réglait un vieux doute, celui des prix devinés au hasard. Les 105 étudiants ont vérifié ce qu'avaient coûté leurs 476 cadeaux, et leurs estimations se sont révélées justes à environ 1 % près pour les objets. La perte tournait autour de 8 % à 10 %, et aucune catégorie de cadeaux ne dégageait de gain net. Des enquêtes menées ailleurs donnent des résultats variés : une perte moyenne de 15 % pour les cadeaux de Diwali chez 74 étudiants indiens, mais un gain pour les cadeaux de la Pâque juive en Israël, selon une étude parue en 2020. Le chiffre exact dépend donc du lieu, de la méthode et de la question posée.",
+        "## Comparer avec ce que l'on s'achète soi-même",
+        "Waldfogel a ensuite changé d'angle. Plutôt que de comparer un cadeau à son prix, il l'a comparé aux achats personnels des mêmes étudiants, dans une étude publiée en 2005. Plus de mille cadeaux et plus de cinq cents achats ont été passés en revue. À dépense égale, les objets choisis pour soi apportaient 10 % à 18 % de valeur en plus. Les psychologues proposent une explication complémentaire. Dans une synthèse de 2016, Jeff Galak, Julian Givi et Elanor Williams suggèrent que celui qui offre pense surtout au moment où le paquet s'ouvre, donc à la surprise, alors que celui qui reçoit pense aux mois d'utilisation qui suivent. D'où des cadeaux spectaculaires mais peu pratiques, ou très personnalisés quand le destinataire en préférerait un plus polyvalent. Les auteurs précisent que ce cadre reste une proposition à tester.",
+        "## Ce qu'il faut retenir",
+        "Selon la première étude, de 10 % à un tiers de la valeur des cadeaux se perd entre le donateur et le destinataire. Les travaux suivants ont tantôt trouvé une perte plus faible, tantôt un gain, et l'écart tient en bonne partie à la façon d'interroger les gens et au choix des personnes interrogées. Une étude de 2005 suggère aussi que nous choisissons en moyenne un peu mieux pour nous-mêmes que les autres ne choisissent pour nous. Cela ne condamne pas les cadeaux pour autant. Les enquêtes demandaient d'écarter la valeur sentimentale et ne mesuraient pas la joie d'offrir, qui sont sans doute les vraies raisons de nos paquets. L'économie éclaire ici une partie du geste, celle qui se compte en argent."
+      ],
+      "sources": [
+        {
+          "titre": "The Deadweight Loss of Christmas",
+          "media": "Waldfogel, 1993, American Economic Review",
+          "url": "https://www.jstor.org/stable/2117564"
+        },
+        {
+          "titre": "Gift-giving and deadweight loss",
+          "media": "Principe et Eisenhauer, 2009, Journal of Socio-Economics",
+          "url": "https://doi.org/10.1016/j.socec.2008.12.005"
+        },
+        {
+          "titre": "Why Certain Gifts Are Great to Give but Not to Get: A Framework for Understanding Errors in Gift Giving",
+          "media": "Galak, Givi et Williams, 2016, Current Directions in Psychological Science",
+          "url": "https://doi.org/10.1177/0963721416656937"
+        },
+        {
+          "titre": "Did holiday gift giving just create a multi-billion-dollar loss for the economy?",
+          "media": "American Economic Association, 2015",
+          "url": "https://www.aeaweb.org/research/did-holiday-gift-giving-just-create-loss"
+        }
+      ]
     }
   ]
 }
